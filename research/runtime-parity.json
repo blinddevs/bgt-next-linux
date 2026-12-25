@@ -1,0 +1,18 @@
+{
+  "modern": "left=abc\nmid0=abc\nmid1=abc\nright=ef\ncontains=-1\nreplace=bb\nempty_digits=0\ndigits=1\nhex=414243\nnumber_hex=ff\ntrim=bcde\nbase64=QUJD\nround=12.35\nconstants=1,2,3,4,2\nfx=D659F171A282B2910C35423A5AA5357C\nfx_inverse=ABC\nserialized=636D566862413D3D000231322E35303030303000615735305A57646C63673D3D00012D3432006447563464413D3D000351554A4400596D39766247566862673D3D00043100\ncomputer_id=da8fH1G0sn3yKaca+PXmZlf86kM\ncalendar=2024,2,29\nroute=1,0;2,0;\nencryption=1A5EADF9E38368D23C6F376A23F218EE\ndecrypt=ABC\ncompression=004142432033\ndecompress=aaaaabbbbbccccc\nsha256=B5D4045C3F466FA91FE2CC6ABE79232A1A57CDF104F7A26E716E0A1E2789DF78\nurl=a+b%2bc%2fd%3f\ntone_position=0\ntone_length=100\nindex=aXc\nabs=4\narray=123\n",
+  "original_execution": {
+    "outcome": "compiled",
+    "diagnostics": [],
+    "title": "",
+    "raw": "",
+    "exit_code": 0,
+    "reason": "",
+    "said": ""
+  },
+  "original": "left=abc\nmid0=abc\nmid1=abc\nright=ef\ncontains=-1\nreplace=bb\nempty_digits=0\ndigits=1\nhex=414243\nnumber_hex=ff\ntrim=bcde\nbase64=QUJD\nround=12.35\nconstants=1,2,3,4,2\nfx=D659F171A282B2910C35423A5AA5357C\nfx_inverse=ABC\nserialized=596D39766247566862673D3D000431006447563464413D3D000351554A4400636D566862413D3D000231322E35303030303000615735305A57646C63673D3D00012D343200\ncomputer_id=da8fH1G0sn3yKaca+PXmZlf86kM\ncalendar=2024,2,29\nroute=1,0;2,0;\nencryption=1A5EADF9E38368D23C6F376A23F218EE\ndecrypt=ABC\ncompression=004142432033\ndecompress=aaaaabbbbbccccc\nsha256=B5D4045C3F466FA91FE2CC6ABE79232A1A57CDF104F7A26E716E0A1E2789DF78\nurl=a+b%2bc%2fd%3f\ntone_position=0\ntone_length=100\nindex=aXc\nabs=4\narray=123\n",
+  "modern_files_read_by_original": true,
+  "encrypted_file_bytes_match": true,
+  "pack_file_bytes_match": true,
+  "comparison_note": "Dictionary serialization record order is unspecified and depends on the C++ hash table; key/type/value records are compared exactly after ordering.",
+  "matches": true
+}

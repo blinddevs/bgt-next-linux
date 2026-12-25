@@ -1,0 +1,5928 @@
+{
+  "scope": "Names and parameter counts only; native signatures, semantics and unextracted APIs need separate verification",
+  "registered": [
+    {
+      "scope": "global",
+      "name": "scan",
+      "arity": 2,
+      "declaration": "uint scan(const string&in, ?&out...)"
+    },
+    {
+      "scope": "global",
+      "name": "format",
+      "arity": 2,
+      "declaration": "string format(const string&in, const ?&in...)"
+    },
+    {
+      "scope": "global",
+      "name": "formatInt",
+      "arity": 3,
+      "declaration": "string formatInt(int64, const string&in = \"\", uint = 0)"
+    },
+    {
+      "scope": "global",
+      "name": "formatUInt",
+      "arity": 3,
+      "declaration": "string formatUInt(uint64, const string&in = \"\", uint = 0)"
+    },
+    {
+      "scope": "global",
+      "name": "formatFloat",
+      "arity": 4,
+      "declaration": "string formatFloat(double, const string&in = \"\", uint = 0, uint = 0)"
+    },
+    {
+      "scope": "global",
+      "name": "parseInt",
+      "arity": 3,
+      "declaration": "int64 parseInt(const string&in, uint = 10, uint&out = 0)"
+    },
+    {
+      "scope": "global",
+      "name": "parseUInt",
+      "arity": 3,
+      "declaration": "uint64 parseUInt(const string&in, uint = 10, uint&out = 0)"
+    },
+    {
+      "scope": "global",
+      "name": "parseFloat",
+      "arity": 2,
+      "declaration": "double parseFloat(const string&in, uint&out = 0)"
+    },
+    {
+      "scope": "global",
+      "name": "join",
+      "arity": 2,
+      "declaration": "string join(const string[]&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "fpFromIEEE",
+      "arity": 1,
+      "declaration": "float fpFromIEEE(uint)"
+    },
+    {
+      "scope": "global",
+      "name": "fpToIEEE",
+      "arity": 1,
+      "declaration": "uint fpToIEEE(float)"
+    },
+    {
+      "scope": "global",
+      "name": "fpFromIEEE",
+      "arity": 1,
+      "declaration": "double fpFromIEEE(uint64)"
+    },
+    {
+      "scope": "global",
+      "name": "fpToIEEE",
+      "arity": 1,
+      "declaration": "uint64 fpToIEEE(double)"
+    },
+    {
+      "scope": "global",
+      "name": "closeTo",
+      "arity": 3,
+      "declaration": "bool closeTo(float, float, float = 0.00001f)"
+    },
+    {
+      "scope": "global",
+      "name": "closeTo",
+      "arity": 3,
+      "declaration": "bool closeTo(double, double, double = 0.0000000001)"
+    },
+    {
+      "scope": "global",
+      "name": "cos",
+      "arity": 1,
+      "declaration": "float cos(float)"
+    },
+    {
+      "scope": "global",
+      "name": "sin",
+      "arity": 1,
+      "declaration": "float sin(float)"
+    },
+    {
+      "scope": "global",
+      "name": "tan",
+      "arity": 1,
+      "declaration": "float tan(float)"
+    },
+    {
+      "scope": "global",
+      "name": "acos",
+      "arity": 1,
+      "declaration": "float acos(float)"
+    },
+    {
+      "scope": "global",
+      "name": "asin",
+      "arity": 1,
+      "declaration": "float asin(float)"
+    },
+    {
+      "scope": "global",
+      "name": "atan",
+      "arity": 1,
+      "declaration": "float atan(float)"
+    },
+    {
+      "scope": "global",
+      "name": "atan2",
+      "arity": 2,
+      "declaration": "float atan2(float, float)"
+    },
+    {
+      "scope": "global",
+      "name": "cosh",
+      "arity": 1,
+      "declaration": "float cosh(float)"
+    },
+    {
+      "scope": "global",
+      "name": "sinh",
+      "arity": 1,
+      "declaration": "float sinh(float)"
+    },
+    {
+      "scope": "global",
+      "name": "tanh",
+      "arity": 1,
+      "declaration": "float tanh(float)"
+    },
+    {
+      "scope": "global",
+      "name": "log",
+      "arity": 1,
+      "declaration": "float log(float)"
+    },
+    {
+      "scope": "global",
+      "name": "log10",
+      "arity": 1,
+      "declaration": "float log10(float)"
+    },
+    {
+      "scope": "global",
+      "name": "pow",
+      "arity": 2,
+      "declaration": "float pow(float, float)"
+    },
+    {
+      "scope": "global",
+      "name": "sqrt",
+      "arity": 1,
+      "declaration": "float sqrt(float)"
+    },
+    {
+      "scope": "global",
+      "name": "ceil",
+      "arity": 1,
+      "declaration": "float ceil(float)"
+    },
+    {
+      "scope": "global",
+      "name": "abs",
+      "arity": 1,
+      "declaration": "float abs(float)"
+    },
+    {
+      "scope": "global",
+      "name": "floor",
+      "arity": 1,
+      "declaration": "float floor(float)"
+    },
+    {
+      "scope": "global",
+      "name": "fraction",
+      "arity": 1,
+      "declaration": "float fraction(float)"
+    },
+    {
+      "scope": "global",
+      "name": "print",
+      "arity": 1,
+      "declaration": "void print(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "assert",
+      "arity": 1,
+      "declaration": "bool assert(bool)"
+    },
+    {
+      "scope": "global",
+      "name": "exit",
+      "arity": 0,
+      "declaration": "void exit()"
+    },
+    {
+      "scope": "global",
+      "name": "wait",
+      "arity": 1,
+      "declaration": "bool wait(int)"
+    },
+    {
+      "scope": "global",
+      "name": "garbage_collect",
+      "arity": 0,
+      "declaration": "void garbage_collect()"
+    },
+    {
+      "scope": "global",
+      "name": "show_game_window",
+      "arity": 1,
+      "declaration": "bool show_game_window(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "set_game_window_title",
+      "arity": 1,
+      "declaration": "bool set_game_window_title(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "alert",
+      "arity": 2,
+      "declaration": "bool alert(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "question",
+      "arity": 2,
+      "declaration": "int question(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "hide_game_window",
+      "arity": 0,
+      "declaration": "bool hide_game_window()"
+    },
+    {
+      "scope": "global",
+      "name": "is_game_window_active",
+      "arity": 0,
+      "declaration": "bool is_game_window_active()"
+    },
+    {
+      "scope": "global",
+      "name": "get_characters",
+      "arity": 0,
+      "declaration": "string get_characters()"
+    },
+    {
+      "scope": "global",
+      "name": "key_down",
+      "arity": 1,
+      "declaration": "bool key_down(int)"
+    },
+    {
+      "scope": "global",
+      "name": "key_up",
+      "arity": 1,
+      "declaration": "bool key_up(int)"
+    },
+    {
+      "scope": "global",
+      "name": "key_pressed",
+      "arity": 1,
+      "declaration": "bool key_pressed(int)"
+    },
+    {
+      "scope": "global",
+      "name": "key_released",
+      "arity": 1,
+      "declaration": "bool key_released(int)"
+    },
+    {
+      "scope": "global",
+      "name": "force_key_down",
+      "arity": 1,
+      "declaration": "bool force_key_down(int)"
+    },
+    {
+      "scope": "global",
+      "name": "force_key_up",
+      "arity": 1,
+      "declaration": "bool force_key_up(int)"
+    },
+    {
+      "scope": "global",
+      "name": "reset_forced_key",
+      "arity": 1,
+      "declaration": "bool reset_forced_key(int)"
+    },
+    {
+      "scope": "global",
+      "name": "reset_all_forced_keys",
+      "arity": 0,
+      "declaration": "bool reset_all_forced_keys()"
+    },
+    {
+      "scope": "global",
+      "name": "keys_down",
+      "arity": 0,
+      "declaration": "int[]@ keys_down()"
+    },
+    {
+      "scope": "global",
+      "name": "keys_up",
+      "arity": 0,
+      "declaration": "int[]@ keys_up()"
+    },
+    {
+      "scope": "global",
+      "name": "keys_pressed",
+      "arity": 0,
+      "declaration": "int[]@ keys_pressed()"
+    },
+    {
+      "scope": "global",
+      "name": "keys_released",
+      "arity": 0,
+      "declaration": "int[]@ keys_released()"
+    },
+    {
+      "scope": "global",
+      "name": "get_MOUSE_X",
+      "arity": 0,
+      "declaration": "int get_MOUSE_X()"
+    },
+    {
+      "scope": "global",
+      "name": "get_MOUSE_Y",
+      "arity": 0,
+      "declaration": "int get_MOUSE_Y()"
+    },
+    {
+      "scope": "global",
+      "name": "mouse_down",
+      "arity": 1,
+      "declaration": "bool mouse_down(int)"
+    },
+    {
+      "scope": "global",
+      "name": "mouse_pressed",
+      "arity": 1,
+      "declaration": "bool mouse_pressed(int)"
+    },
+    {
+      "scope": "global",
+      "name": "mouse_update",
+      "arity": 0,
+      "declaration": "bool mouse_update()"
+    },
+    {
+      "scope": "global",
+      "name": "get_MOUSE_Z",
+      "arity": 0,
+      "declaration": "int get_MOUSE_Z()"
+    },
+    {
+      "scope": "global",
+      "name": "install_keyhook",
+      "arity": 0,
+      "declaration": "bool install_keyhook()"
+    },
+    {
+      "scope": "global",
+      "name": "uninstall_keyhook",
+      "arity": 0,
+      "declaration": "bool uninstall_keyhook()"
+    },
+    {
+      "scope": "global",
+      "name": "clipboard_copy_text",
+      "arity": 1,
+      "declaration": "bool clipboard_copy_text(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "clipboard_read_text",
+      "arity": 0,
+      "declaration": "string clipboard_read_text()"
+    },
+    {
+      "scope": "global",
+      "name": "read_environment_variable",
+      "arity": 1,
+      "declaration": "string read_environment_variable(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "get_DIRECTORY_TEMP",
+      "arity": 0,
+      "declaration": "string get_DIRECTORY_TEMP()"
+    },
+    {
+      "scope": "global",
+      "name": "get_COMMAND_LINE",
+      "arity": 0,
+      "declaration": "string get_COMMAND_LINE()"
+    },
+    {
+      "scope": "global",
+      "name": "get_SCRIPT_COMPILED",
+      "arity": 0,
+      "declaration": "bool get_SCRIPT_COMPILED()"
+    },
+    {
+      "scope": "global",
+      "name": "get_SCRIPT_CURRENT_LINE",
+      "arity": 0,
+      "declaration": "int get_SCRIPT_CURRENT_LINE()"
+    },
+    {
+      "scope": "global",
+      "name": "get_SCRIPT_CURRENT_FILE",
+      "arity": 0,
+      "declaration": "string get_SCRIPT_CURRENT_FILE()"
+    },
+    {
+      "scope": "global",
+      "name": "get_SCRIPT_CURRENT_FUNCTION",
+      "arity": 0,
+      "declaration": "string get_SCRIPT_CURRENT_FUNCTION()"
+    },
+    {
+      "scope": "global",
+      "name": "get_call_stack_size",
+      "arity": 0,
+      "declaration": "double get_call_stack_size()"
+    },
+    {
+      "scope": "global",
+      "name": "get_call_stack",
+      "arity": 0,
+      "declaration": "string get_call_stack()"
+    },
+    {
+      "scope": "global",
+      "name": "get_last_error",
+      "arity": 0,
+      "declaration": "int get_last_error()"
+    },
+    {
+      "scope": "global",
+      "name": "get_last_error_text",
+      "arity": 0,
+      "declaration": "string get_last_error_text()"
+    },
+    {
+      "scope": "global",
+      "name": "set_error_output",
+      "arity": 1,
+      "declaration": "bool set_error_output(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "random",
+      "arity": 2,
+      "declaration": "int random(int, int)"
+    },
+    {
+      "scope": "global",
+      "name": "random_get_state",
+      "arity": 0,
+      "declaration": "string random_get_state()"
+    },
+    {
+      "scope": "global",
+      "name": "random_set_state",
+      "arity": 1,
+      "declaration": "bool random_set_state(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "round",
+      "arity": 2,
+      "declaration": "double round(double, int = 0)"
+    },
+    {
+      "scope": "global",
+      "name": "absolute",
+      "arity": 1,
+      "declaration": "double absolute(double)"
+    },
+    {
+      "scope": "global",
+      "name": "ceiling",
+      "arity": 1,
+      "declaration": "double ceiling(double)"
+    },
+    {
+      "scope": "global",
+      "name": "sine",
+      "arity": 1,
+      "declaration": "double sine(double)"
+    },
+    {
+      "scope": "global",
+      "name": "cosine",
+      "arity": 1,
+      "declaration": "double cosine(double)"
+    },
+    {
+      "scope": "global",
+      "name": "tangent",
+      "arity": 1,
+      "declaration": "double tangent(double)"
+    },
+    {
+      "scope": "global",
+      "name": "arc_sine",
+      "arity": 1,
+      "declaration": "double arc_sine(double)"
+    },
+    {
+      "scope": "global",
+      "name": "arc_cosine",
+      "arity": 1,
+      "declaration": "double arc_cosine(double)"
+    },
+    {
+      "scope": "global",
+      "name": "arc_tangent",
+      "arity": 1,
+      "declaration": "double arc_tangent(double)"
+    },
+    {
+      "scope": "global",
+      "name": "square_root",
+      "arity": 1,
+      "declaration": "double square_root(double)"
+    },
+    {
+      "scope": "global",
+      "name": "power",
+      "arity": 2,
+      "declaration": "double power(double, double)"
+    },
+    {
+      "scope": "global",
+      "name": "exponent",
+      "arity": 1,
+      "declaration": "double exponent(double)"
+    },
+    {
+      "scope": "global",
+      "name": "string_len",
+      "arity": 1,
+      "declaration": "double string_len(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_left",
+      "arity": 2,
+      "declaration": "string string_left(const string&in, uint)"
+    },
+    {
+      "scope": "global",
+      "name": "string_right",
+      "arity": 2,
+      "declaration": "string string_right(const string&in, uint)"
+    },
+    {
+      "scope": "global",
+      "name": "string_mid",
+      "arity": 3,
+      "declaration": "string string_mid(const string&in, uint, uint)"
+    },
+    {
+      "scope": "global",
+      "name": "string_trim_left",
+      "arity": 2,
+      "declaration": "string string_trim_left(const string&in, uint)"
+    },
+    {
+      "scope": "global",
+      "name": "string_trim_right",
+      "arity": 2,
+      "declaration": "string string_trim_right(const string&in, uint)"
+    },
+    {
+      "scope": "global",
+      "name": "string_reverse",
+      "arity": 1,
+      "declaration": "string string_reverse(string)"
+    },
+    {
+      "scope": "global",
+      "name": "string_to_upper_case",
+      "arity": 1,
+      "declaration": "string string_to_upper_case(string)"
+    },
+    {
+      "scope": "global",
+      "name": "string_to_lower_case",
+      "arity": 1,
+      "declaration": "string string_to_lower_case(string)"
+    },
+    {
+      "scope": "global",
+      "name": "string_contains",
+      "arity": 3,
+      "declaration": "int string_contains(const string&in, const string&in, int = 1)"
+    },
+    {
+      "scope": "global",
+      "name": "string_replace",
+      "arity": 4,
+      "declaration": "string string_replace(string, const string&in, const string&in, bool = true)"
+    },
+    {
+      "scope": "global",
+      "name": "string_is_digits",
+      "arity": 1,
+      "declaration": "bool string_is_digits(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_is_alphabetic",
+      "arity": 1,
+      "declaration": "bool string_is_alphabetic(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_is_alphanumeric",
+      "arity": 1,
+      "declaration": "bool string_is_alphanumeric(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_is_upper_case",
+      "arity": 1,
+      "declaration": "bool string_is_upper_case(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_is_lower_case",
+      "arity": 1,
+      "declaration": "bool string_is_lower_case(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_to_number",
+      "arity": 1,
+      "declaration": "double string_to_number(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "number_to_hex_string",
+      "arity": 1,
+      "declaration": "string number_to_hex_string(double)"
+    },
+    {
+      "scope": "global",
+      "name": "hex_string_to_number",
+      "arity": 1,
+      "declaration": "double hex_string_to_number(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "character_to_ascii",
+      "arity": 1,
+      "declaration": "double character_to_ascii(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "ascii_to_character",
+      "arity": 1,
+      "declaration": "string ascii_to_character(double)"
+    },
+    {
+      "scope": "global",
+      "name": "string_to_hex",
+      "arity": 1,
+      "declaration": "string string_to_hex(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "hex_to_string",
+      "arity": 1,
+      "declaration": "string hex_to_string(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_split",
+      "arity": 3,
+      "declaration": "string[]@ string_split(const string&in, const string&in, bool = true)"
+    },
+    {
+      "scope": "global",
+      "name": "string_distance",
+      "arity": 2,
+      "declaration": "int string_distance(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_base64_encode",
+      "arity": 1,
+      "declaration": "string string_base64_encode(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_base64_decode",
+      "arity": 1,
+      "declaration": "string string_base64_decode(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "crc32",
+      "arity": 1,
+      "declaration": "uint crc32(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "number_to_words",
+      "arity": 2,
+      "declaration": "string number_to_words(double, bool = false)"
+    },
+    {
+      "scope": "global",
+      "name": "file_exists",
+      "arity": 1,
+      "declaration": "bool file_exists(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "directory_exists",
+      "arity": 1,
+      "declaration": "bool directory_exists(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "file_delete",
+      "arity": 1,
+      "declaration": "bool file_delete(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "directory_delete",
+      "arity": 1,
+      "declaration": "bool directory_delete(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "directory_create",
+      "arity": 1,
+      "declaration": "bool directory_create(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "file_copy",
+      "arity": 3,
+      "declaration": "bool file_copy(const string&in, const string&in, bool = false)"
+    },
+    {
+      "scope": "global",
+      "name": "find_files",
+      "arity": 1,
+      "declaration": "string[]@ find_files(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "find_directories",
+      "arity": 1,
+      "declaration": "string[]@ find_directories(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "set_sound_storage",
+      "arity": 1,
+      "declaration": "bool set_sound_storage(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "list_sound_devices",
+      "arity": 0,
+      "declaration": "string[]@ list_sound_devices()"
+    },
+    {
+      "scope": "global",
+      "name": "open_sound_device",
+      "arity": 1,
+      "declaration": "bool open_sound_device(int)"
+    },
+    {
+      "scope": "global",
+      "name": "get_sound_master_volume",
+      "arity": 0,
+      "declaration": "double get_sound_master_volume()"
+    },
+    {
+      "scope": "global",
+      "name": "set_sound_master_volume",
+      "arity": 1,
+      "declaration": "bool set_sound_master_volume(double)"
+    },
+    {
+      "scope": "global",
+      "name": "get_sound_storage",
+      "arity": 0,
+      "declaration": "string get_sound_storage()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DATE_YEAR",
+      "arity": 0,
+      "declaration": "int get_DATE_YEAR()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DATE_MONTH",
+      "arity": 0,
+      "declaration": "int get_DATE_MONTH()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DATE_DAY",
+      "arity": 0,
+      "declaration": "int get_DATE_DAY()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DATE_WEEKDAY",
+      "arity": 0,
+      "declaration": "int get_DATE_WEEKDAY()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DATE_MONTH_NAME",
+      "arity": 0,
+      "declaration": "string get_DATE_MONTH_NAME()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DATE_WEEKDAY_NAME",
+      "arity": 0,
+      "declaration": "string get_DATE_WEEKDAY_NAME()"
+    },
+    {
+      "scope": "global",
+      "name": "get_TIME_HOUR",
+      "arity": 0,
+      "declaration": "int get_TIME_HOUR()"
+    },
+    {
+      "scope": "global",
+      "name": "get_TIME_MINUTE",
+      "arity": 0,
+      "declaration": "int get_TIME_MINUTE()"
+    },
+    {
+      "scope": "global",
+      "name": "get_TIME_SECOND",
+      "arity": 0,
+      "declaration": "int get_TIME_SECOND()"
+    },
+    {
+      "scope": "global",
+      "name": "screen_reader_speak",
+      "arity": 2,
+      "declaration": "bool screen_reader_speak(int, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "screen_reader_speak_interrupt",
+      "arity": 2,
+      "declaration": "bool screen_reader_speak_interrupt(int, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "screen_reader_stop_speech",
+      "arity": 1,
+      "declaration": "bool screen_reader_stop_speech(int)"
+    },
+    {
+      "scope": "global",
+      "name": "screen_reader_is_running",
+      "arity": 1,
+      "declaration": "bool screen_reader_is_running(int)"
+    },
+    {
+      "scope": "global",
+      "name": "screen_reader_unload_library",
+      "arity": 1,
+      "declaration": "bool screen_reader_unload_library(int)"
+    },
+    {
+      "scope": "global",
+      "name": "screen_reader_braille",
+      "arity": 2,
+      "declaration": "bool screen_reader_braille(int, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "screen_reader_set_library_path",
+      "arity": 2,
+      "declaration": "bool screen_reader_set_library_path(int, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_encrypt",
+      "arity": 2,
+      "declaration": "string string_encrypt(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_decrypt",
+      "arity": 2,
+      "declaration": "string string_decrypt(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "file_encrypt",
+      "arity": 3,
+      "declaration": "bool file_encrypt(const string&in, const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "file_decrypt",
+      "arity": 3,
+      "declaration": "bool file_decrypt(const string&in, const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_hash",
+      "arity": 3,
+      "declaration": "string string_hash(const string&in, int, bool = false)"
+    },
+    {
+      "scope": "global",
+      "name": "file_hash",
+      "arity": 3,
+      "declaration": "string file_hash(const string&in, int, bool = false)"
+    },
+    {
+      "scope": "global",
+      "name": "string_compress",
+      "arity": 1,
+      "declaration": "string string_compress(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "string_decompress",
+      "arity": 1,
+      "declaration": "string string_decompress(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "add_fx",
+      "arity": 2,
+      "declaration": "string add_fx(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "delete_fx",
+      "arity": 2,
+      "declaration": "string delete_fx(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "url_get",
+      "arity": 1,
+      "declaration": "string url_get(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "url_post",
+      "arity": 2,
+      "declaration": "string url_post(const string&in, const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "url_encode",
+      "arity": 1,
+      "declaration": "string url_encode(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "url_decode",
+      "arity": 1,
+      "declaration": "string url_decode(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "set_sound_decryption_key",
+      "arity": 2,
+      "declaration": "bool set_sound_decryption_key(const string&in, bool = false)"
+    },
+    {
+      "scope": "global",
+      "name": "serialize",
+      "arity": 1,
+      "declaration": "string serialize(dictionary@)"
+    },
+    {
+      "scope": "global",
+      "name": "deserialize",
+      "arity": 1,
+      "declaration": "dictionary@ deserialize(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "start_profiling",
+      "arity": 0,
+      "declaration": "bool start_profiling()"
+    },
+    {
+      "scope": "global",
+      "name": "stop_profiling",
+      "arity": 0,
+      "declaration": "bool stop_profiling()"
+    },
+    {
+      "scope": "global",
+      "name": "generate_profile",
+      "arity": 1,
+      "declaration": "bool generate_profile(const string&in)"
+    },
+    {
+      "scope": "global",
+      "name": "is_admin",
+      "arity": 0,
+      "declaration": "bool is_admin()"
+    },
+    {
+      "scope": "global",
+      "name": "input_box",
+      "arity": 3,
+      "declaration": "string input_box(const string&in, const string&in, const string&in = \"\")"
+    },
+    {
+      "scope": "global",
+      "name": "get_DIRECTORY_APPDATA",
+      "arity": 0,
+      "declaration": "string get_DIRECTORY_APPDATA()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DIRECTORY_COMMON_APPDATA",
+      "arity": 0,
+      "declaration": "string get_DIRECTORY_COMMON_APPDATA()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DIRECTORY_LOCAL_APPDATA",
+      "arity": 0,
+      "declaration": "string get_DIRECTORY_LOCAL_APPDATA()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DIRECTORY_DESKTOP",
+      "arity": 0,
+      "declaration": "string get_DIRECTORY_DESKTOP()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DIRECTORY_DESKTOP_VIRTUAL",
+      "arity": 0,
+      "declaration": "string get_DIRECTORY_DESKTOP_VIRTUAL()"
+    },
+    {
+      "scope": "global",
+      "name": "get_DIRECTORY_MY_DOCUMENTS",
+      "arity": 0,
+      "declaration": "string get_DIRECTORY_MY_DOCUMENTS()"
+    },
+    {
+      "scope": "global",
+      "name": "get_SCRIPT_EXECUTABLE",
+      "arity": 0,
+      "declaration": "string get_SCRIPT_EXECUTABLE()"
+    },
+    {
+      "scope": "global",
+      "name": "get_TIME_SYSTEM_RUNNING_MILLISECONDS",
+      "arity": 0,
+      "declaration": "uint get_TIME_SYSTEM_RUNNING_MILLISECONDS()"
+    },
+    {
+      "scope": "global",
+      "name": "get_TIME_STAMP",
+      "arity": 0,
+      "declaration": "int get_TIME_STAMP()"
+    },
+    {
+      "scope": "global",
+      "name": "run",
+      "arity": 4,
+      "declaration": "bool run(const string&in, const string&in, bool = false, bool = false)"
+    },
+    {
+      "scope": "global",
+      "name": "generate_computer_id",
+      "arity": 2,
+      "declaration": "string generate_computer_id(const string&in, bool = false)"
+    },
+    {
+      "scope": "global",
+      "name": "string_create_from_pointer",
+      "arity": 2,
+      "declaration": "string string_create_from_pointer(uint64, uint = 0)"
+    },
+    {
+      "scope": "string",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "string& opAssign(const string&in)"
+    },
+    {
+      "scope": "string",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "string& opAddAssign(const string&in)"
+    },
+    {
+      "scope": "string",
+      "name": "opEquals",
+      "arity": 1,
+      "declaration": "bool opEquals(const string&in) const"
+    },
+    {
+      "scope": "string",
+      "name": "opCmp",
+      "arity": 1,
+      "declaration": "int opCmp(const string&in) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "string opAdd(const string&in) const"
+    },
+    {
+      "scope": "string",
+      "name": "length",
+      "arity": 0,
+      "declaration": "uint length() const"
+    },
+    {
+      "scope": "string",
+      "name": "resize",
+      "arity": 1,
+      "declaration": "void resize(uint)"
+    },
+    {
+      "scope": "string",
+      "name": "isEmpty",
+      "arity": 0,
+      "declaration": "bool isEmpty() const"
+    },
+    {
+      "scope": "string",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "string& opAssign(double)"
+    },
+    {
+      "scope": "string",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "string& opAddAssign(double)"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "string opAdd(double) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd_r",
+      "arity": 1,
+      "declaration": "string opAdd_r(double) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "string& opAssign(float)"
+    },
+    {
+      "scope": "string",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "string& opAddAssign(float)"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "string opAdd(float) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd_r",
+      "arity": 1,
+      "declaration": "string opAdd_r(float) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "string& opAssign(int64)"
+    },
+    {
+      "scope": "string",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "string& opAddAssign(int64)"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "string opAdd(int64) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd_r",
+      "arity": 1,
+      "declaration": "string opAdd_r(int64) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "string& opAssign(uint64)"
+    },
+    {
+      "scope": "string",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "string& opAddAssign(uint64)"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "string opAdd(uint64) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd_r",
+      "arity": 1,
+      "declaration": "string opAdd_r(uint64) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "string& opAssign(bool)"
+    },
+    {
+      "scope": "string",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "string& opAddAssign(bool)"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "string opAdd(bool) const"
+    },
+    {
+      "scope": "string",
+      "name": "opAdd_r",
+      "arity": 1,
+      "declaration": "string opAdd_r(bool) const"
+    },
+    {
+      "scope": "string",
+      "name": "substr",
+      "arity": 2,
+      "declaration": "string substr(uint = 0, int = -1) const"
+    },
+    {
+      "scope": "string",
+      "name": "findFirst",
+      "arity": 2,
+      "declaration": "int findFirst(const string&in, uint = 0) const"
+    },
+    {
+      "scope": "string",
+      "name": "findFirstOf",
+      "arity": 2,
+      "declaration": "int findFirstOf(const string&in, uint = 0) const"
+    },
+    {
+      "scope": "string",
+      "name": "findFirstNotOf",
+      "arity": 2,
+      "declaration": "int findFirstNotOf(const string&in, uint = 0) const"
+    },
+    {
+      "scope": "string",
+      "name": "findLast",
+      "arity": 2,
+      "declaration": "int findLast(const string&in, int = -1) const"
+    },
+    {
+      "scope": "string",
+      "name": "findLastOf",
+      "arity": 2,
+      "declaration": "int findLastOf(const string&in, int = -1) const"
+    },
+    {
+      "scope": "string",
+      "name": "findLastNotOf",
+      "arity": 2,
+      "declaration": "int findLastNotOf(const string&in, int = -1) const"
+    },
+    {
+      "scope": "string",
+      "name": "insert",
+      "arity": 2,
+      "declaration": "void insert(uint, const string&in)"
+    },
+    {
+      "scope": "string",
+      "name": "erase",
+      "arity": 2,
+      "declaration": "void erase(uint, int = -1)"
+    },
+    {
+      "scope": "string",
+      "name": "regexFind",
+      "arity": 3,
+      "declaration": "int regexFind(const string&in, uint = 0, uint&out = void) const"
+    },
+    {
+      "scope": "string",
+      "name": "split",
+      "arity": 1,
+      "declaration": "string[]@ split(const string&in) const"
+    },
+    {
+      "scope": "string",
+      "name": "get_opIndex",
+      "arity": 1,
+      "declaration": "string get_opIndex(uint) const"
+    },
+    {
+      "scope": "string",
+      "name": "set_opIndex",
+      "arity": 2,
+      "declaration": "void set_opIndex(uint, const string&in)"
+    },
+    {
+      "scope": "string",
+      "name": "get_size",
+      "arity": 0,
+      "declaration": "uint get_size() const"
+    },
+    {
+      "scope": "string",
+      "name": "reserve",
+      "arity": 1,
+      "declaration": "void reserve(uint)"
+    },
+    {
+      "scope": "string",
+      "name": "is_empty",
+      "arity": 0,
+      "declaration": "bool is_empty() const"
+    },
+    {
+      "scope": "array",
+      "name": "opIndex",
+      "arity": 1,
+      "declaration": "T& opIndex(uint)"
+    },
+    {
+      "scope": "array",
+      "name": "opIndex",
+      "arity": 1,
+      "declaration": "const T& opIndex(uint) const"
+    },
+    {
+      "scope": "array",
+      "name": "opForBegin",
+      "arity": 0,
+      "declaration": "uint opForBegin() const"
+    },
+    {
+      "scope": "array",
+      "name": "opForEnd",
+      "arity": 1,
+      "declaration": "bool opForEnd(uint) const"
+    },
+    {
+      "scope": "array",
+      "name": "opForNext",
+      "arity": 1,
+      "declaration": "uint opForNext(uint) const"
+    },
+    {
+      "scope": "array",
+      "name": "opForValue0",
+      "arity": 1,
+      "declaration": "const T& opForValue0(uint) const"
+    },
+    {
+      "scope": "array",
+      "name": "opForValue1",
+      "arity": 1,
+      "declaration": "uint opForValue1(uint) const"
+    },
+    {
+      "scope": "array",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "T[]& opAssign(const T[]&in)"
+    },
+    {
+      "scope": "array",
+      "name": "insertAt",
+      "arity": 2,
+      "declaration": "void insertAt(uint, const T&in)"
+    },
+    {
+      "scope": "array",
+      "name": "insertAt",
+      "arity": 2,
+      "declaration": "void insertAt(uint, const T[]&inout)"
+    },
+    {
+      "scope": "array",
+      "name": "insertLast",
+      "arity": 1,
+      "declaration": "void insertLast(const T&in)"
+    },
+    {
+      "scope": "array",
+      "name": "removeAt",
+      "arity": 1,
+      "declaration": "void removeAt(uint)"
+    },
+    {
+      "scope": "array",
+      "name": "removeLast",
+      "arity": 0,
+      "declaration": "void removeLast()"
+    },
+    {
+      "scope": "array",
+      "name": "removeRange",
+      "arity": 2,
+      "declaration": "void removeRange(uint, uint)"
+    },
+    {
+      "scope": "array",
+      "name": "length",
+      "arity": 0,
+      "declaration": "uint length() const"
+    },
+    {
+      "scope": "array",
+      "name": "reserve",
+      "arity": 1,
+      "declaration": "void reserve(uint)"
+    },
+    {
+      "scope": "array",
+      "name": "resize",
+      "arity": 1,
+      "declaration": "void resize(uint)"
+    },
+    {
+      "scope": "array",
+      "name": "sortAsc",
+      "arity": 0,
+      "declaration": "void sortAsc()"
+    },
+    {
+      "scope": "array",
+      "name": "sortAsc",
+      "arity": 2,
+      "declaration": "void sortAsc(uint, uint)"
+    },
+    {
+      "scope": "array",
+      "name": "sortDesc",
+      "arity": 0,
+      "declaration": "void sortDesc()"
+    },
+    {
+      "scope": "array",
+      "name": "sortDesc",
+      "arity": 2,
+      "declaration": "void sortDesc(uint, uint)"
+    },
+    {
+      "scope": "array",
+      "name": "reverse",
+      "arity": 0,
+      "declaration": "void reverse()"
+    },
+    {
+      "scope": "array",
+      "name": "find",
+      "arity": 1,
+      "declaration": "int find(const T&in) const"
+    },
+    {
+      "scope": "array",
+      "name": "find",
+      "arity": 2,
+      "declaration": "int find(uint, const T&in) const"
+    },
+    {
+      "scope": "array",
+      "name": "findByRef",
+      "arity": 1,
+      "declaration": "int findByRef(const T&in) const"
+    },
+    {
+      "scope": "array",
+      "name": "findByRef",
+      "arity": 2,
+      "declaration": "int findByRef(uint, const T&in) const"
+    },
+    {
+      "scope": "array",
+      "name": "opEquals",
+      "arity": 1,
+      "declaration": "bool opEquals(const T[]&in) const"
+    },
+    {
+      "scope": "array",
+      "name": "isEmpty",
+      "arity": 0,
+      "declaration": "bool isEmpty() const"
+    },
+    {
+      "scope": "array",
+      "name": "sort",
+      "arity": 3,
+      "declaration": "void sort(T[]::less&in, uint = 0, uint = uint(-1))"
+    },
+    {
+      "scope": "array",
+      "name": "insert_at",
+      "arity": 2,
+      "declaration": "void insert_at(uint, const T&in)"
+    },
+    {
+      "scope": "array",
+      "name": "insert_last",
+      "arity": 1,
+      "declaration": "void insert_last(const T&in)"
+    },
+    {
+      "scope": "array",
+      "name": "remove_at",
+      "arity": 1,
+      "declaration": "void remove_at(uint)"
+    },
+    {
+      "scope": "array",
+      "name": "remove_last",
+      "arity": 0,
+      "declaration": "void remove_last()"
+    },
+    {
+      "scope": "array",
+      "name": "sort_ascending",
+      "arity": 0,
+      "declaration": "void sort_ascending()"
+    },
+    {
+      "scope": "array",
+      "name": "sort_ascending",
+      "arity": 2,
+      "declaration": "void sort_ascending(uint, uint)"
+    },
+    {
+      "scope": "array",
+      "name": "sort_descending",
+      "arity": 0,
+      "declaration": "void sort_descending()"
+    },
+    {
+      "scope": "array",
+      "name": "sort_descending",
+      "arity": 2,
+      "declaration": "void sort_descending(uint, uint)"
+    },
+    {
+      "scope": "array",
+      "name": "is_empty",
+      "arity": 0,
+      "declaration": "bool is_empty() const"
+    },
+    {
+      "scope": "array",
+      "name": "find_by_reference",
+      "arity": 1,
+      "declaration": "int find_by_reference(const T&in) const"
+    },
+    {
+      "scope": "array",
+      "name": "find_by_reference",
+      "arity": 2,
+      "declaration": "int find_by_reference(uint, const T&in) const"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "dictionaryValue& opAssign(const dictionaryValue&in)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opHndlAssign",
+      "arity": 1,
+      "declaration": "dictionaryValue& opHndlAssign(const ?&in)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opHndlAssign",
+      "arity": 1,
+      "declaration": "dictionaryValue& opHndlAssign(const dictionaryValue&in)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "dictionaryValue& opAssign(const ?&in)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "dictionaryValue& opAssign(double)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "dictionaryValue& opAssign(int64)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opCast",
+      "arity": 1,
+      "declaration": "void opCast(?&out)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opConv",
+      "arity": 1,
+      "declaration": "void opConv(?&out)"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opConv",
+      "arity": 0,
+      "declaration": "int64 opConv()"
+    },
+    {
+      "scope": "dictionaryValue",
+      "name": "opConv",
+      "arity": 0,
+      "declaration": "double opConv()"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "dictionary& opAssign(const dictionary&in)"
+    },
+    {
+      "scope": "dictionary",
+      "name": "set",
+      "arity": 2,
+      "declaration": "void set(const string&in, const ?&in)"
+    },
+    {
+      "scope": "dictionary",
+      "name": "get",
+      "arity": 2,
+      "declaration": "bool get(const string&in, ?&out) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "set",
+      "arity": 2,
+      "declaration": "void set(const string&in, const int64&in)"
+    },
+    {
+      "scope": "dictionary",
+      "name": "get",
+      "arity": 2,
+      "declaration": "bool get(const string&in, int64&out) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "set",
+      "arity": 2,
+      "declaration": "void set(const string&in, const double&in)"
+    },
+    {
+      "scope": "dictionary",
+      "name": "get",
+      "arity": 2,
+      "declaration": "bool get(const string&in, double&out) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "exists",
+      "arity": 1,
+      "declaration": "bool exists(const string&in) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "isEmpty",
+      "arity": 0,
+      "declaration": "bool isEmpty() const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "getSize",
+      "arity": 0,
+      "declaration": "uint getSize() const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "delete",
+      "arity": 1,
+      "declaration": "bool delete(const string&in)"
+    },
+    {
+      "scope": "dictionary",
+      "name": "deleteAll",
+      "arity": 0,
+      "declaration": "void deleteAll()"
+    },
+    {
+      "scope": "dictionary",
+      "name": "getKeys",
+      "arity": 0,
+      "declaration": "string[]@ getKeys() const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opIndex",
+      "arity": 1,
+      "declaration": "dictionaryValue& opIndex(const string&in)"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opIndex",
+      "arity": 1,
+      "declaration": "const dictionaryValue& opIndex(const string&in) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opForBegin",
+      "arity": 0,
+      "declaration": "dictionaryIter@ opForBegin() const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opForEnd",
+      "arity": 1,
+      "declaration": "bool opForEnd(dictionaryIter@) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opForNext",
+      "arity": 1,
+      "declaration": "dictionaryIter@ opForNext(dictionaryIter@) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opForValue0",
+      "arity": 1,
+      "declaration": "const dictionaryValue& opForValue0(dictionaryIter@) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "opForValue1",
+      "arity": 1,
+      "declaration": "const string& opForValue1(dictionaryIter@) const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "get_keys",
+      "arity": 0,
+      "declaration": "string[]@ get_keys() const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "is_empty",
+      "arity": 0,
+      "declaration": "bool is_empty() const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "get_size",
+      "arity": 0,
+      "declaration": "uint get_size() const"
+    },
+    {
+      "scope": "dictionary",
+      "name": "delete_all",
+      "arity": 0,
+      "declaration": "void delete_all()"
+    },
+    {
+      "scope": "timer",
+      "name": "get_elapsed",
+      "arity": 0,
+      "declaration": "double get_elapsed() const"
+    },
+    {
+      "scope": "timer",
+      "name": "restart",
+      "arity": 0,
+      "declaration": "bool restart() const"
+    },
+    {
+      "scope": "timer",
+      "name": "force",
+      "arity": 1,
+      "declaration": "bool force(double) const"
+    },
+    {
+      "scope": "timer",
+      "name": "pause",
+      "arity": 0,
+      "declaration": "bool pause() const"
+    },
+    {
+      "scope": "timer",
+      "name": "resume",
+      "arity": 0,
+      "declaration": "bool resume() const"
+    },
+    {
+      "scope": "timer",
+      "name": "get_running",
+      "arity": 0,
+      "declaration": "bool get_running() const"
+    },
+    {
+      "scope": "file",
+      "name": "open",
+      "arity": 2,
+      "declaration": "bool open(const string&in, const string&in) const"
+    },
+    {
+      "scope": "file",
+      "name": "close",
+      "arity": 0,
+      "declaration": "bool close() const"
+    },
+    {
+      "scope": "file",
+      "name": "read",
+      "arity": 1,
+      "declaration": "string read(double = 0) const"
+    },
+    {
+      "scope": "file",
+      "name": "read_until",
+      "arity": 2,
+      "declaration": "string read_until(const string&in, bool = false) const"
+    },
+    {
+      "scope": "file",
+      "name": "write",
+      "arity": 1,
+      "declaration": "double write(const string&in) const"
+    },
+    {
+      "scope": "file",
+      "name": "seek",
+      "arity": 1,
+      "declaration": "bool seek(double) const"
+    },
+    {
+      "scope": "file",
+      "name": "get_size",
+      "arity": 0,
+      "declaration": "double get_size() const"
+    },
+    {
+      "scope": "file",
+      "name": "get_position",
+      "arity": 0,
+      "declaration": "double get_position() const"
+    },
+    {
+      "scope": "file",
+      "name": "get_active",
+      "arity": 0,
+      "declaration": "bool get_active() const"
+    },
+    {
+      "scope": "file",
+      "name": "get_reached_end",
+      "arity": 0,
+      "declaration": "bool get_reached_end() const"
+    },
+    {
+      "scope": "sound",
+      "name": "load",
+      "arity": 1,
+      "declaration": "bool load(const string&in) const"
+    },
+    {
+      "scope": "sound",
+      "name": "stream",
+      "arity": 1,
+      "declaration": "bool stream(const string&in) const"
+    },
+    {
+      "scope": "sound",
+      "name": "load_from_memory",
+      "arity": 1,
+      "declaration": "bool load_from_memory(const string&in) const"
+    },
+    {
+      "scope": "sound",
+      "name": "close",
+      "arity": 0,
+      "declaration": "bool close() const"
+    },
+    {
+      "scope": "sound",
+      "name": "play",
+      "arity": 0,
+      "declaration": "bool play() const"
+    },
+    {
+      "scope": "sound",
+      "name": "play_looped",
+      "arity": 0,
+      "declaration": "bool play_looped() const"
+    },
+    {
+      "scope": "sound",
+      "name": "play_wait",
+      "arity": 0,
+      "declaration": "bool play_wait() const"
+    },
+    {
+      "scope": "sound",
+      "name": "pause",
+      "arity": 0,
+      "declaration": "bool pause() const"
+    },
+    {
+      "scope": "sound",
+      "name": "stop",
+      "arity": 0,
+      "declaration": "bool stop() const"
+    },
+    {
+      "scope": "sound",
+      "name": "seek",
+      "arity": 1,
+      "declaration": "bool seek(double) const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_pan",
+      "arity": 0,
+      "declaration": "double get_pan() const"
+    },
+    {
+      "scope": "sound",
+      "name": "set_pan",
+      "arity": 1,
+      "declaration": "void set_pan(double)"
+    },
+    {
+      "scope": "sound",
+      "name": "get_volume",
+      "arity": 0,
+      "declaration": "double get_volume() const"
+    },
+    {
+      "scope": "sound",
+      "name": "set_volume",
+      "arity": 1,
+      "declaration": "void set_volume(double)"
+    },
+    {
+      "scope": "sound",
+      "name": "get_pitch",
+      "arity": 0,
+      "declaration": "double get_pitch() const"
+    },
+    {
+      "scope": "sound",
+      "name": "set_pitch",
+      "arity": 1,
+      "declaration": "void set_pitch(double)"
+    },
+    {
+      "scope": "sound",
+      "name": "get_pitch_lower_limit",
+      "arity": 0,
+      "declaration": "double get_pitch_lower_limit() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_length",
+      "arity": 0,
+      "declaration": "double get_length() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_position",
+      "arity": 0,
+      "declaration": "double get_position() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_channels",
+      "arity": 0,
+      "declaration": "double get_channels() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_sample_rate",
+      "arity": 0,
+      "declaration": "double get_sample_rate() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_bits",
+      "arity": 0,
+      "declaration": "double get_bits() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_active",
+      "arity": 0,
+      "declaration": "bool get_active() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_playing",
+      "arity": 0,
+      "declaration": "bool get_playing() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_paused",
+      "arity": 0,
+      "declaration": "bool get_paused() const"
+    },
+    {
+      "scope": "sound",
+      "name": "get_clone",
+      "arity": 0,
+      "declaration": "bool get_clone() const"
+    },
+    {
+      "scope": "network_event",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "network_event& opAssign(const network_event&in)"
+    },
+    {
+      "scope": "network_event",
+      "name": "get_type",
+      "arity": 0,
+      "declaration": "int get_type() const"
+    },
+    {
+      "scope": "network_event",
+      "name": "get_peer_id",
+      "arity": 0,
+      "declaration": "uint get_peer_id() const"
+    },
+    {
+      "scope": "network_event",
+      "name": "get_channel",
+      "arity": 0,
+      "declaration": "int get_channel() const"
+    },
+    {
+      "scope": "network_event",
+      "name": "get_message",
+      "arity": 0,
+      "declaration": "string get_message() const"
+    },
+    {
+      "scope": "network",
+      "name": "setup_server",
+      "arity": 3,
+      "declaration": "bool setup_server(int, int, int) const"
+    },
+    {
+      "scope": "network",
+      "name": "setup_client",
+      "arity": 2,
+      "declaration": "bool setup_client(int, int) const"
+    },
+    {
+      "scope": "network",
+      "name": "connect",
+      "arity": 2,
+      "declaration": "uint connect(const string&in, int) const"
+    },
+    {
+      "scope": "network",
+      "name": "send_reliable",
+      "arity": 3,
+      "declaration": "bool send_reliable(uint, const string&in, int) const"
+    },
+    {
+      "scope": "network",
+      "name": "send_unreliable",
+      "arity": 3,
+      "declaration": "bool send_unreliable(uint, const string&in, int) const"
+    },
+    {
+      "scope": "network",
+      "name": "request",
+      "arity": 0,
+      "declaration": "network_event@ request() const"
+    },
+    {
+      "scope": "network",
+      "name": "get_peer_average_round_trip_time",
+      "arity": 1,
+      "declaration": "double get_peer_average_round_trip_time(uint) const"
+    },
+    {
+      "scope": "network",
+      "name": "get_peer_list",
+      "arity": 0,
+      "declaration": "uint[]@ get_peer_list() const"
+    },
+    {
+      "scope": "network",
+      "name": "get_peer_address",
+      "arity": 1,
+      "declaration": "string get_peer_address(uint) const"
+    },
+    {
+      "scope": "network",
+      "name": "set_bandwidth_limits",
+      "arity": 2,
+      "declaration": "bool set_bandwidth_limits(double, double) const"
+    },
+    {
+      "scope": "network",
+      "name": "disconnect_peer_softly",
+      "arity": 1,
+      "declaration": "bool disconnect_peer_softly(uint) const"
+    },
+    {
+      "scope": "network",
+      "name": "disconnect_peer",
+      "arity": 1,
+      "declaration": "bool disconnect_peer(uint) const"
+    },
+    {
+      "scope": "network",
+      "name": "disconnect_peer_forcefully",
+      "arity": 1,
+      "declaration": "bool disconnect_peer_forcefully(uint) const"
+    },
+    {
+      "scope": "network",
+      "name": "destroy",
+      "arity": 0,
+      "declaration": "bool destroy() const"
+    },
+    {
+      "scope": "network",
+      "name": "get_connected_peers",
+      "arity": 0,
+      "declaration": "int get_connected_peers() const"
+    },
+    {
+      "scope": "network",
+      "name": "get_bytes_sent",
+      "arity": 0,
+      "declaration": "double get_bytes_sent() const"
+    },
+    {
+      "scope": "network",
+      "name": "get_bytes_received",
+      "arity": 0,
+      "declaration": "double get_bytes_received() const"
+    },
+    {
+      "scope": "vector",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "vector& opAssign(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "vector& opAddAssign(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "opSubAssign",
+      "arity": 1,
+      "declaration": "vector& opSubAssign(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "opMulAssign",
+      "arity": 1,
+      "declaration": "vector& opMulAssign(float)"
+    },
+    {
+      "scope": "vector",
+      "name": "opDivAssign",
+      "arity": 1,
+      "declaration": "vector& opDivAssign(float)"
+    },
+    {
+      "scope": "vector",
+      "name": "opEquals",
+      "arity": 1,
+      "declaration": "bool opEquals(const vector&in) const"
+    },
+    {
+      "scope": "vector",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "vector opAdd(const vector&in) const"
+    },
+    {
+      "scope": "vector",
+      "name": "opSub",
+      "arity": 1,
+      "declaration": "vector opSub(const vector&in) const"
+    },
+    {
+      "scope": "vector",
+      "name": "opMul",
+      "arity": 1,
+      "declaration": "vector opMul(float) const"
+    },
+    {
+      "scope": "vector",
+      "name": "opMul_r",
+      "arity": 1,
+      "declaration": "vector opMul_r(float) const"
+    },
+    {
+      "scope": "vector",
+      "name": "opDiv",
+      "arity": 1,
+      "declaration": "vector opDiv(float) const"
+    },
+    {
+      "scope": "vector",
+      "name": "length",
+      "arity": 0,
+      "declaration": "float length() const"
+    },
+    {
+      "scope": "vector",
+      "name": "get_xyz",
+      "arity": 0,
+      "declaration": "vector get_xyz() const"
+    },
+    {
+      "scope": "vector",
+      "name": "set_xyz",
+      "arity": 1,
+      "declaration": "void set_xyz(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "get_yzx",
+      "arity": 0,
+      "declaration": "vector get_yzx() const"
+    },
+    {
+      "scope": "vector",
+      "name": "set_yzx",
+      "arity": 1,
+      "declaration": "void set_yzx(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "get_zxy",
+      "arity": 0,
+      "declaration": "vector get_zxy() const"
+    },
+    {
+      "scope": "vector",
+      "name": "set_zxy",
+      "arity": 1,
+      "declaration": "void set_zxy(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "get_zyx",
+      "arity": 0,
+      "declaration": "vector get_zyx() const"
+    },
+    {
+      "scope": "vector",
+      "name": "set_zyx",
+      "arity": 1,
+      "declaration": "void set_zyx(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "get_yxz",
+      "arity": 0,
+      "declaration": "vector get_yxz() const"
+    },
+    {
+      "scope": "vector",
+      "name": "set_yxz",
+      "arity": 1,
+      "declaration": "void set_yxz(const vector&in)"
+    },
+    {
+      "scope": "vector",
+      "name": "get_xzy",
+      "arity": 0,
+      "declaration": "vector get_xzy() const"
+    },
+    {
+      "scope": "vector",
+      "name": "set_xzy",
+      "arity": 1,
+      "declaration": "void set_xzy(const vector&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "vector3& opAssign(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "opAddAssign",
+      "arity": 1,
+      "declaration": "vector3& opAddAssign(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "opSubAssign",
+      "arity": 1,
+      "declaration": "vector3& opSubAssign(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "opMulAssign",
+      "arity": 1,
+      "declaration": "vector3& opMulAssign(float)"
+    },
+    {
+      "scope": "vector3",
+      "name": "opDivAssign",
+      "arity": 1,
+      "declaration": "vector3& opDivAssign(float)"
+    },
+    {
+      "scope": "vector3",
+      "name": "opEquals",
+      "arity": 1,
+      "declaration": "bool opEquals(const vector3&in) const"
+    },
+    {
+      "scope": "vector3",
+      "name": "opAdd",
+      "arity": 1,
+      "declaration": "vector3 opAdd(const vector3&in) const"
+    },
+    {
+      "scope": "vector3",
+      "name": "opSub",
+      "arity": 1,
+      "declaration": "vector3 opSub(const vector3&in) const"
+    },
+    {
+      "scope": "vector3",
+      "name": "opMul",
+      "arity": 1,
+      "declaration": "vector3 opMul(float) const"
+    },
+    {
+      "scope": "vector3",
+      "name": "opMul_r",
+      "arity": 1,
+      "declaration": "vector3 opMul_r(float) const"
+    },
+    {
+      "scope": "vector3",
+      "name": "opDiv",
+      "arity": 1,
+      "declaration": "vector3 opDiv(float) const"
+    },
+    {
+      "scope": "vector3",
+      "name": "length",
+      "arity": 0,
+      "declaration": "float length() const"
+    },
+    {
+      "scope": "vector3",
+      "name": "get_xyz",
+      "arity": 0,
+      "declaration": "vector3 get_xyz() const"
+    },
+    {
+      "scope": "vector3",
+      "name": "set_xyz",
+      "arity": 1,
+      "declaration": "void set_xyz(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "get_yzx",
+      "arity": 0,
+      "declaration": "vector3 get_yzx() const"
+    },
+    {
+      "scope": "vector3",
+      "name": "set_yzx",
+      "arity": 1,
+      "declaration": "void set_yzx(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "get_zxy",
+      "arity": 0,
+      "declaration": "vector3 get_zxy() const"
+    },
+    {
+      "scope": "vector3",
+      "name": "set_zxy",
+      "arity": 1,
+      "declaration": "void set_zxy(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "get_zyx",
+      "arity": 0,
+      "declaration": "vector3 get_zyx() const"
+    },
+    {
+      "scope": "vector3",
+      "name": "set_zyx",
+      "arity": 1,
+      "declaration": "void set_zyx(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "get_yxz",
+      "arity": 0,
+      "declaration": "vector3 get_yxz() const"
+    },
+    {
+      "scope": "vector3",
+      "name": "set_yxz",
+      "arity": 1,
+      "declaration": "void set_yxz(const vector3&in)"
+    },
+    {
+      "scope": "vector3",
+      "name": "get_xzy",
+      "arity": 0,
+      "declaration": "vector3 get_xzy() const"
+    },
+    {
+      "scope": "vector3",
+      "name": "set_xzy",
+      "arity": 1,
+      "declaration": "void set_xzy(const vector3&in)"
+    },
+    {
+      "scope": "calendar",
+      "name": "opAssign",
+      "arity": 1,
+      "declaration": "calendar& opAssign(const calendar&in)"
+    },
+    {
+      "scope": "calendar",
+      "name": "opCmp",
+      "arity": 1,
+      "declaration": "int opCmp(const calendar&in) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "set",
+      "arity": 6,
+      "declaration": "bool set(int, int, int, int = 0, int = 0, int = 0) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "reset",
+      "arity": 0,
+      "declaration": "bool reset() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "add_years",
+      "arity": 1,
+      "declaration": "bool add_years(int)"
+    },
+    {
+      "scope": "calendar",
+      "name": "add_months",
+      "arity": 1,
+      "declaration": "bool add_months(int)"
+    },
+    {
+      "scope": "calendar",
+      "name": "add_days",
+      "arity": 1,
+      "declaration": "bool add_days(int)"
+    },
+    {
+      "scope": "calendar",
+      "name": "add_hours",
+      "arity": 1,
+      "declaration": "bool add_hours(int)"
+    },
+    {
+      "scope": "calendar",
+      "name": "add_minutes",
+      "arity": 1,
+      "declaration": "bool add_minutes(int)"
+    },
+    {
+      "scope": "calendar",
+      "name": "add_seconds",
+      "arity": 1,
+      "declaration": "bool add_seconds(int)"
+    },
+    {
+      "scope": "calendar",
+      "name": "diff_years",
+      "arity": 1,
+      "declaration": "double diff_years(calendar@) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "diff_months",
+      "arity": 1,
+      "declaration": "double diff_months(calendar@) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "diff_days",
+      "arity": 1,
+      "declaration": "double diff_days(calendar@) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "diff_hours",
+      "arity": 1,
+      "declaration": "double diff_hours(calendar@) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "diff_minutes",
+      "arity": 1,
+      "declaration": "double diff_minutes(calendar@) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "diff_seconds",
+      "arity": 1,
+      "declaration": "double diff_seconds(calendar@) const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_year",
+      "arity": 0,
+      "declaration": "int get_year() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_month",
+      "arity": 0,
+      "declaration": "int get_month() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_day",
+      "arity": 0,
+      "declaration": "int get_day() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_weekday",
+      "arity": 0,
+      "declaration": "int get_weekday() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_hour",
+      "arity": 0,
+      "declaration": "int get_hour() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_minute",
+      "arity": 0,
+      "declaration": "int get_minute() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_second",
+      "arity": 0,
+      "declaration": "int get_second() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_leap_year",
+      "arity": 0,
+      "declaration": "bool get_leap_year() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_month_name",
+      "arity": 0,
+      "declaration": "string get_month_name() const"
+    },
+    {
+      "scope": "calendar",
+      "name": "get_weekday_name",
+      "arity": 0,
+      "declaration": "string get_weekday_name() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "speak",
+      "arity": 1,
+      "declaration": "bool speak(const string&in) const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "speak_interrupt",
+      "arity": 1,
+      "declaration": "bool speak_interrupt(const string&in) const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "speak_wait",
+      "arity": 1,
+      "declaration": "bool speak_wait(const string&in) const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "speak_interrupt_wait",
+      "arity": 1,
+      "declaration": "bool speak_interrupt_wait(const string&in) const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "stop",
+      "arity": 0,
+      "declaration": "bool stop() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "refresh_voice_list",
+      "arity": 0,
+      "declaration": "bool refresh_voice_list()"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "get_voice_names",
+      "arity": 0,
+      "declaration": "string[]@ get_voice_names() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "set_current_voice",
+      "arity": 1,
+      "declaration": "bool set_current_voice(int)"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "speak_to_file",
+      "arity": 2,
+      "declaration": "bool speak_to_file(const string&in, const string&in) const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "get_active",
+      "arity": 0,
+      "declaration": "bool get_active() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "get_speaking",
+      "arity": 0,
+      "declaration": "bool get_speaking() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "get_rate",
+      "arity": 0,
+      "declaration": "int get_rate() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "set_rate",
+      "arity": 1,
+      "declaration": "void set_rate(int)"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "get_volume",
+      "arity": 0,
+      "declaration": "int get_volume() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "set_volume",
+      "arity": 1,
+      "declaration": "void set_volume(int)"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "get_pitch",
+      "arity": 0,
+      "declaration": "int get_pitch() const"
+    },
+    {
+      "scope": "tts_voice",
+      "name": "set_pitch",
+      "arity": 1,
+      "declaration": "void set_pitch(int)"
+    },
+    {
+      "scope": "joystick",
+      "name": "set",
+      "arity": 1,
+      "declaration": "bool set(int)"
+    },
+    {
+      "scope": "joystick",
+      "name": "refresh_joystick_list",
+      "arity": 0,
+      "declaration": "bool refresh_joystick_list()"
+    },
+    {
+      "scope": "joystick",
+      "name": "list_joysticks",
+      "arity": 0,
+      "declaration": "string[]@ list_joysticks() const"
+    },
+    {
+      "scope": "joystick",
+      "name": "pov_centered",
+      "arity": 1,
+      "declaration": "bool pov_centered(int)"
+    },
+    {
+      "scope": "joystick",
+      "name": "button_down",
+      "arity": 1,
+      "declaration": "bool button_down(int)"
+    },
+    {
+      "scope": "joystick",
+      "name": "button_up",
+      "arity": 1,
+      "declaration": "bool button_up(int)"
+    },
+    {
+      "scope": "joystick",
+      "name": "button_pressed",
+      "arity": 1,
+      "declaration": "bool button_pressed(int)"
+    },
+    {
+      "scope": "joystick",
+      "name": "button_released",
+      "arity": 1,
+      "declaration": "bool button_released(int)"
+    },
+    {
+      "scope": "joystick",
+      "name": "buttons_down",
+      "arity": 0,
+      "declaration": "int[]@ buttons_down()"
+    },
+    {
+      "scope": "joystick",
+      "name": "buttons_up",
+      "arity": 0,
+      "declaration": "int[]@ buttons_up()"
+    },
+    {
+      "scope": "joystick",
+      "name": "buttons_pressed",
+      "arity": 0,
+      "declaration": "int[]@ buttons_pressed()"
+    },
+    {
+      "scope": "joystick",
+      "name": "buttons_released",
+      "arity": 0,
+      "declaration": "int[]@ buttons_released()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_active",
+      "arity": 0,
+      "declaration": "bool get_active()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_has_x",
+      "arity": 0,
+      "declaration": "bool get_has_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_has_y",
+      "arity": 0,
+      "declaration": "bool get_has_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_has_z",
+      "arity": 0,
+      "declaration": "bool get_has_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_has_r_x",
+      "arity": 0,
+      "declaration": "bool get_has_r_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_has_r_y",
+      "arity": 0,
+      "declaration": "bool get_has_r_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_has_r_z",
+      "arity": 0,
+      "declaration": "bool get_has_r_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_joysticks",
+      "arity": 0,
+      "declaration": "uint get_joysticks()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_sliders",
+      "arity": 0,
+      "declaration": "uint get_sliders()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_buttons",
+      "arity": 0,
+      "declaration": "uint get_buttons()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_povs",
+      "arity": 0,
+      "declaration": "uint get_povs()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_pov_1",
+      "arity": 0,
+      "declaration": "uint get_pov_1()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_pov_2",
+      "arity": 0,
+      "declaration": "uint get_pov_2()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_pov_3",
+      "arity": 0,
+      "declaration": "uint get_pov_3()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_pov_4",
+      "arity": 0,
+      "declaration": "uint get_pov_4()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_name",
+      "arity": 0,
+      "declaration": "string get_name()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_preferred_joystick",
+      "arity": 0,
+      "declaration": "int get_preferred_joystick()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_x",
+      "arity": 0,
+      "declaration": "int get_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_y",
+      "arity": 0,
+      "declaration": "int get_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_z",
+      "arity": 0,
+      "declaration": "int get_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_slider_1",
+      "arity": 0,
+      "declaration": "int get_slider_1()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_slider_2",
+      "arity": 0,
+      "declaration": "int get_slider_2()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_v_x",
+      "arity": 0,
+      "declaration": "int get_v_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_v_y",
+      "arity": 0,
+      "declaration": "int get_v_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_v_z",
+      "arity": 0,
+      "declaration": "int get_v_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_v_slider_1",
+      "arity": 0,
+      "declaration": "int get_v_slider_1()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_v_slider_2",
+      "arity": 0,
+      "declaration": "int get_v_slider_2()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_a_x",
+      "arity": 0,
+      "declaration": "int get_a_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_a_y",
+      "arity": 0,
+      "declaration": "int get_a_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_a_z",
+      "arity": 0,
+      "declaration": "int get_a_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_a_slider_1",
+      "arity": 0,
+      "declaration": "int get_a_slider_1()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_a_slider_2",
+      "arity": 0,
+      "declaration": "int get_a_slider_2()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_f_x",
+      "arity": 0,
+      "declaration": "int get_f_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_f_y",
+      "arity": 0,
+      "declaration": "int get_f_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_f_z",
+      "arity": 0,
+      "declaration": "int get_f_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_f_slider_1",
+      "arity": 0,
+      "declaration": "int get_f_slider_1()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_f_slider_2",
+      "arity": 0,
+      "declaration": "int get_f_slider_2()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_r_x",
+      "arity": 0,
+      "declaration": "int get_r_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_r_y",
+      "arity": 0,
+      "declaration": "int get_r_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_r_z",
+      "arity": 0,
+      "declaration": "int get_r_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_vr_x",
+      "arity": 0,
+      "declaration": "int get_vr_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_vr_y",
+      "arity": 0,
+      "declaration": "int get_vr_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_vr_z",
+      "arity": 0,
+      "declaration": "int get_vr_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_ar_x",
+      "arity": 0,
+      "declaration": "int get_ar_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_ar_y",
+      "arity": 0,
+      "declaration": "int get_ar_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_ar_z",
+      "arity": 0,
+      "declaration": "int get_ar_z()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_fr_x",
+      "arity": 0,
+      "declaration": "int get_fr_x()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_fr_y",
+      "arity": 0,
+      "declaration": "int get_fr_y()"
+    },
+    {
+      "scope": "joystick",
+      "name": "get_fr_z",
+      "arity": 0,
+      "declaration": "int get_fr_z()"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "seek",
+      "arity": 1,
+      "declaration": "bool seek(double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "seek_ms",
+      "arity": 1,
+      "declaration": "bool seek_ms(double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "rest",
+      "arity": 1,
+      "declaration": "bool rest(double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "rest_ms",
+      "arity": 1,
+      "declaration": "bool rest_ms(double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "rewind",
+      "arity": 1,
+      "declaration": "bool rewind(double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "rewind_ms",
+      "arity": 1,
+      "declaration": "bool rewind_ms(double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "freq",
+      "arity": 2,
+      "declaration": "bool freq(const string&in, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "freq_ms",
+      "arity": 2,
+      "declaration": "bool freq_ms(const string&in, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "freq_bend",
+      "arity": 5,
+      "declaration": "bool freq_bend(const string&in, double, double, double, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "freq_bend_ms",
+      "arity": 5,
+      "declaration": "bool freq_bend_ms(const string&in, double, double, double, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "note",
+      "arity": 2,
+      "declaration": "bool note(const string&in, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "note_ms",
+      "arity": 2,
+      "declaration": "bool note_ms(const string&in, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "note_bend",
+      "arity": 5,
+      "declaration": "bool note_bend(const string&in, double, double, double, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "note_bend_ms",
+      "arity": 5,
+      "declaration": "bool note_bend_ms(const string&in, double, double, double, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_edge_fades",
+      "arity": 2,
+      "declaration": "bool set_edge_fades(double, double) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "write_wave_file",
+      "arity": 1,
+      "declaration": "bool write_wave_file(const string&in) const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "write_wave_sound",
+      "arity": 0,
+      "declaration": "sound@ write_wave_sound() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "reset",
+      "arity": 0,
+      "declaration": "bool reset() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_tempo",
+      "arity": 0,
+      "declaration": "double get_tempo() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_tempo",
+      "arity": 1,
+      "declaration": "void set_tempo(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_waveform_type",
+      "arity": 0,
+      "declaration": "double get_waveform_type() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_waveform_type",
+      "arity": 1,
+      "declaration": "void set_waveform_type(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_note_transpose",
+      "arity": 0,
+      "declaration": "double get_note_transpose() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_note_transpose",
+      "arity": 1,
+      "declaration": "void set_note_transpose(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_freq_transpose",
+      "arity": 0,
+      "declaration": "double get_freq_transpose() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_freq_transpose",
+      "arity": 1,
+      "declaration": "void set_freq_transpose(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_volume",
+      "arity": 0,
+      "declaration": "double get_volume() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_volume",
+      "arity": 1,
+      "declaration": "void set_volume(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_pan",
+      "arity": 0,
+      "declaration": "double get_pan() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_pan",
+      "arity": 1,
+      "declaration": "void set_pan(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_reverb_room_size",
+      "arity": 0,
+      "declaration": "double get_reverb_room_size() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_reverb_room_size",
+      "arity": 1,
+      "declaration": "void set_reverb_room_size(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_reverb_damping",
+      "arity": 0,
+      "declaration": "double get_reverb_damping() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_reverb_damping",
+      "arity": 1,
+      "declaration": "void set_reverb_damping(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_reverb_wet_level",
+      "arity": 0,
+      "declaration": "double get_reverb_wet_level() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_reverb_wet_level",
+      "arity": 1,
+      "declaration": "void set_reverb_wet_level(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_reverb_dry_level",
+      "arity": 0,
+      "declaration": "double get_reverb_dry_level() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_reverb_dry_level",
+      "arity": 1,
+      "declaration": "void set_reverb_dry_level(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_reverb_decay",
+      "arity": 0,
+      "declaration": "double get_reverb_decay() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_reverb_decay",
+      "arity": 1,
+      "declaration": "void set_reverb_decay(double)"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_position",
+      "arity": 0,
+      "declaration": "double get_position() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_position_ms",
+      "arity": 0,
+      "declaration": "double get_position_ms() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_length",
+      "arity": 0,
+      "declaration": "double get_length() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_length_ms",
+      "arity": 0,
+      "declaration": "double get_length_ms() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "get_reverb",
+      "arity": 0,
+      "declaration": "bool get_reverb() const"
+    },
+    {
+      "scope": "tone_synth",
+      "name": "set_reverb",
+      "arity": 1,
+      "declaration": "void set_reverb(bool)"
+    },
+    {
+      "scope": "http",
+      "name": "get",
+      "arity": 1,
+      "declaration": "string get(const string&in)"
+    },
+    {
+      "scope": "http",
+      "name": "get_headers",
+      "arity": 1,
+      "declaration": "string get_headers(const string&in)"
+    },
+    {
+      "scope": "http",
+      "name": "post",
+      "arity": 2,
+      "declaration": "string post(const string&in, const string&in)"
+    },
+    {
+      "scope": "http",
+      "name": "request",
+      "arity": 0,
+      "declaration": "string request()"
+    },
+    {
+      "scope": "http",
+      "name": "get_progress",
+      "arity": 0,
+      "declaration": "bool get_progress() const"
+    },
+    {
+      "scope": "http",
+      "name": "get_running",
+      "arity": 0,
+      "declaration": "bool get_running() const"
+    },
+    {
+      "scope": "http",
+      "name": "get_headers",
+      "arity": 0,
+      "declaration": "string get_headers() const"
+    },
+    {
+      "scope": "http",
+      "name": "get_return_code",
+      "arity": 0,
+      "declaration": "string get_return_code() const"
+    },
+    {
+      "scope": "http",
+      "name": "get_message",
+      "arity": 0,
+      "declaration": "string get_message() const"
+    },
+    {
+      "scope": "http",
+      "name": "get_user_agent",
+      "arity": 0,
+      "declaration": "string get_user_agent() const"
+    },
+    {
+      "scope": "http",
+      "name": "set_user_agent",
+      "arity": 1,
+      "declaration": "void set_user_agent(const string&in)"
+    },
+    {
+      "scope": "settings",
+      "name": "setup",
+      "arity": 3,
+      "declaration": "bool setup(const string&in, const string&in, bool = false) const"
+    },
+    {
+      "scope": "settings",
+      "name": "close",
+      "arity": 0,
+      "declaration": "bool close() const"
+    },
+    {
+      "scope": "settings",
+      "name": "read_string",
+      "arity": 1,
+      "declaration": "string read_string(const string&in) const"
+    },
+    {
+      "scope": "settings",
+      "name": "read_number",
+      "arity": 1,
+      "declaration": "double read_number(const string&in) const"
+    },
+    {
+      "scope": "settings",
+      "name": "write_string",
+      "arity": 2,
+      "declaration": "bool write_string(const string&in, const string&in) const"
+    },
+    {
+      "scope": "settings",
+      "name": "write_number",
+      "arity": 2,
+      "declaration": "bool write_number(const string&in, double) const"
+    },
+    {
+      "scope": "settings",
+      "name": "remove_value",
+      "arity": 1,
+      "declaration": "bool remove_value(const string&in) const"
+    },
+    {
+      "scope": "settings",
+      "name": "exists",
+      "arity": 1,
+      "declaration": "bool exists(const string&in) const"
+    },
+    {
+      "scope": "settings",
+      "name": "get_valid",
+      "arity": 0,
+      "declaration": "bool get_valid() const"
+    },
+    {
+      "scope": "settings",
+      "name": "remove_product",
+      "arity": 0,
+      "declaration": "bool remove_product() const"
+    },
+    {
+      "scope": "instance",
+      "name": "get_is_already_running",
+      "arity": 0,
+      "declaration": "bool get_is_already_running() const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "open",
+      "arity": 1,
+      "declaration": "bool open(const string&in) const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "create",
+      "arity": 1,
+      "declaration": "bool create(const string&in) const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "add_file",
+      "arity": 2,
+      "declaration": "bool add_file(const string&in, const string&in) const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "extract_file",
+      "arity": 2,
+      "declaration": "bool extract_file(const string&in, const string&in) const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "get_file",
+      "arity": 1,
+      "declaration": "file@ get_file(const string&in) const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "file_exists",
+      "arity": 1,
+      "declaration": "bool file_exists(const string&in) const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "list_files",
+      "arity": 0,
+      "declaration": "string[]@ list_files() const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "close",
+      "arity": 0,
+      "declaration": "bool close() const"
+    },
+    {
+      "scope": "pack_file",
+      "name": "get_file_count",
+      "arity": 0,
+      "declaration": "double get_file_count() const"
+    },
+    {
+      "scope": "combination",
+      "name": "reset",
+      "arity": 0,
+      "declaration": "void reset()"
+    },
+    {
+      "scope": "combination",
+      "name": "generate_unique_combinations",
+      "arity": 2,
+      "declaration": "bool generate_unique_combinations(uint, uint)"
+    },
+    {
+      "scope": "combination",
+      "name": "generate_all_combinations",
+      "arity": 2,
+      "declaration": "bool generate_all_combinations(uint, uint)"
+    },
+    {
+      "scope": "combination",
+      "name": "next",
+      "arity": 1,
+      "declaration": "bool next(int[]@)"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "create_map",
+      "arity": 2,
+      "declaration": "bool create_map(int, int)"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "destroy_map",
+      "arity": 0,
+      "declaration": "bool destroy_map()"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "cancel",
+      "arity": 0,
+      "declaration": "bool cancel()"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "set_callback_function",
+      "arity": 1,
+      "declaration": "bool set_callback_function(pathfinder_callback@)"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "find",
+      "arity": 5,
+      "declaration": "vector[]@ find(int, int, int, int, const string&in = \"\")"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "get_allow_diagonals",
+      "arity": 0,
+      "declaration": "bool get_allow_diagonals() const"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "set_allow_diagonals",
+      "arity": 1,
+      "declaration": "void set_allow_diagonals(bool)"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "get_desperation_factor",
+      "arity": 0,
+      "declaration": "int get_desperation_factor() const"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "set_desperation_factor",
+      "arity": 1,
+      "declaration": "void set_desperation_factor(int)"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "get_search_range",
+      "arity": 0,
+      "declaration": "int get_search_range() const"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "set_search_range",
+      "arity": 1,
+      "declaration": "void set_search_range(int)"
+    },
+    {
+      "scope": "pathfinder",
+      "name": "get_active",
+      "arity": 0,
+      "declaration": "bool get_active() const"
+    },
+    {
+      "scope": "library",
+      "name": "load",
+      "arity": 1,
+      "declaration": "bool load(const string&in)"
+    },
+    {
+      "scope": "library",
+      "name": "unload",
+      "arity": 0,
+      "declaration": "bool unload()"
+    },
+    {
+      "scope": "library",
+      "name": "get_active",
+      "arity": 0,
+      "declaration": "bool get_active() const"
+    },
+    {
+      "scope": "library",
+      "name": "call",
+      "arity": 11,
+      "declaration": "dictionary@ call(const string&in, const ?&in = null, const ?&in = null, const ?&in = null, const ?&in = null, const ?&in = null, const ?&in = null, const ?&in = null, const ?&in = null, const ?&in = null, const ?&in = null)"
+    }
+  ],
+  "original": [
+    {
+      "scope": "network_event",
+      "signature": "network_event &opAssign(const network_event &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network_event",
+      "signature": "int get_type() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network_event",
+      "signature": "uint get_peer_id() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network_event",
+      "signature": "int get_channel() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool setup_server(int& in, int& in, int& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool setup_client(int& in, int& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "uint connect(string& in, int& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool send_unreliable(uint& in, string& in, int& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool send_reliable(uint& in, string& in, int& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "network_event@ request()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "double get_peer_average_round_trip_time(uint& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "uint[]@ get_peer_list() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "string get_peer_address(uint& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool set_bandwidth_limits(double& in, double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool disconnect_peer_softly(uint& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool disconnect_peer(uint& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool disconnect_peer_forcefully(uint& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "bool destroy()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "int get_connected_peers() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "double get_bytes_sent() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "network",
+      "signature": "double get_bytes_received() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "timer",
+      "signature": "bool restart() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "timer",
+      "signature": "bool force(double) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "timer",
+      "signature": "bool pause() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "timer",
+      "signature": "bool resume() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "timer",
+      "signature": "double get_elapsed()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "bool setup(const string, const string, bool) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "bool close() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "string read_string(const string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "double read_number(const string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "bool write_string(const string, const string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "bool write_number(const string, double) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "bool remove_value(const string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "settings",
+      "signature": "bool exists(const string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "bool open(string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "bool create(string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "bool add_file(string& in, string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "bool extract_file(string& in, string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "file@ get_file(string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "bool file_exists(string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "string[]@ list_files() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "bool close() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pack_file",
+      "signature": "double get_file_count() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool load(const string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool load_from_memory(const string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool stream(const string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool close() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool play() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool play_wait() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool play_looped() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool pause() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool stop() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool seek(double) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_pan() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "void set_pan(double)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_volume() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "void set_volume(double)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_pitch() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "void set_pitch(double)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_pitch_lower_limit() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool get_playing() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool get_active() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool get_paused() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "bool get_clone() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_channels() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_sample_rate() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_bits() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "sound",
+      "signature": "double get_length() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "instance",
+      "signature": "bool get_is_already_running() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool set(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool refresh_joystick_list()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "string[]@ list_joysticks()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool pov_centered(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool button_down(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool button_up(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool button_pressed(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool button_released(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "int[]@ buttons_down()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "int[]@ buttons_up()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "int[]@ buttons_pressed()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "int[]@ buttons_released()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool get_active()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_joysticks()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "int get_preferred_joystick()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool get_has_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool get_has_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool get_has_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool get_has_r_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool get_has_r_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "bool get_has_r_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_sliders()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_buttons()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_povs()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "string get_name()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_r_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_r_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_r_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_slider_1()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_slider_2()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_pov_1()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_pov_2()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_pov_3()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "uint get_pov_4()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_v_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_v_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_v_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_vr_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_vr_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_vr_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_v_slider_1()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_v_slider_2()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_a_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_a_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_a_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_ar_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_ar_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_ar_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_a_slider_1()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_a_slider_2()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_f_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_f_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_f_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_fr_x()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_fr_y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_fr_z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "joystick",
+      "signature": "long get_f_slider_1()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "dictionary &opAssign(const dictionary &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "void set(const string &in, ?&in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "bool get(const string &in, ?&out) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "string[]@ get_keys() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "void set(const string &in, int64&in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "bool get(const string &in, int64&out) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "void set(const string &in, double&in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "bool get(const string &in, double&out) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "bool exists(const string &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "bool is_empty() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "uint get_size() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "void delete(const string &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "dictionary",
+      "signature": "void delete_all()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAssign(const string &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAddAssign(const string &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "bool opEquals(const string &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "int opCmp(const string &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd(const string &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "uint length() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "void resize(uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "uint get_size() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "void reserve(uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "bool is_empty() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "void set_opIndex(uint index, const string &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string get_opIndex(uint index) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAssign(double)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAddAssign(double)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd(double) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd_r(double) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAssign(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAddAssign(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd(int) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd_r(int) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAssign(uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAddAssign(uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd(uint) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd_r(uint) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAssign(bool)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string &opAddAssign(bool)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "string",
+      "signature": "string opAdd(bool) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool speak_interrupt(string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool speak_wait(string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool speak_interrupt_wait(string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool speak_to_file(const string& in, string)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool stop() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool refresh_voice_list() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "string[]@ get_voice_names() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool set_current_voice(int) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool get_speaking() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "bool get_active() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "int get_rate() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "void set_rate(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "int get_volume() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "void set_volume(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tts_voice",
+      "signature": "int get_pitch() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool seek_ms(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool rest_ms(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool rewind_ms(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool freq_bend(string& in, double& in, double& in, double& in, double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool note_bend(string& in, double& in, double& in, double& in, double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool seek(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool rest(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool rewind(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool note(string& in, double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool note_ms(string& in, double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool freq(string& in, double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool freq_ms(string& in, double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool set_edge_fades(double& in, double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool write_wave_file(const string& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "sound@ write_wave_sound() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool reset() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_tempo() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_tempo(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_waveform_type() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_waveform_type(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_position_ms() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_position() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_length_ms() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_length() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_note_transpose() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_note_transpose(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_freq_transpose() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_freq_transpose(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_volume() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_volume(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_pan() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_pan(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_reverb_room_size() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_reverb_room_size(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_reverb_damping() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_reverb_damping(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_reverb_wet_level() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_reverb_wet_level(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_reverb_dry_level() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_reverb_dry_level(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "double get_reverb_decay() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "void set_reverb_decay(double& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "tone_synth",
+      "signature": "bool get_reverb() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "calendar &opAssign(calendar&in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int opCmp(const calendar&in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool set(int& in, int& in, int& in, int&in, int&in, int& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool reset() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool add_years(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool add_months(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool add_days(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool add_hours(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool add_minutes(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool add_seconds(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "double diff_years(calendar@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "double diff_months(calendar@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "double diff_days(calendar@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "double diff_hours(calendar@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "double diff_minutes(calendar@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "double diff_seconds(calendar@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int get_year() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "bool get_leap_year() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int get_month() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "string get_month_name() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int get_day() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int get_weekday() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "string get_weekday_name() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int get_hour() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int get_minute() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "calendar",
+      "signature": "int get_second() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector &opAddAssign(const vector &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector &opSubAssign(const vector &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector &opMulAssign(float)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector &opDivAssign(float)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "bool opEquals(const vector &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector opAdd(const vector &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector opSub(const vector &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector opMul(float) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector opMul_r(float) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector opDiv(float) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "float length() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector get_xyz() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector get_yzx() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector get_zxy() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector get_zyx() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector get_yxz() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "vector get_xzy() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "void set_xyz(const vector &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "void set_yzx(const vector &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "void set_zxy(const vector &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "void set_zyx(const vector &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector",
+      "signature": "void set_yxz(const vector &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 &opAddAssign(const vector3 &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 &opSubAssign(const vector3 &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 &opMulAssign(float)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 &opDivAssign(float)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "bool opEquals(const vector3 &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 opAdd(const vector3 &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 opSub(const vector3 &in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 opMul_r(float) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 opMul(float) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 opDiv(float) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "float length() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 get_xyz() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 get_yzx() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 get_zxy() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 get_zyx() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 get_yxz() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "vector3 get_xzy() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "void set_xyz(const vector3 &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "void set_yzx(const vector3 &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "void set_zxy(const vector3 &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "void set_zyx(const vector3 &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "vector3",
+      "signature": "void set_yxz(const vector3 &in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "bool create_map(int& in, int& in) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "vector[]@ find(int& in, int& in, int& in, int& in, string) const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "bool set_callback_function(pathfinder_callback@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "bool destroy_map() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "bool cancel() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "bool get_allow_diagonals() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "void set_allow_diagonals(bool& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "int get_desperation_factor() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "void set_desperation_factor(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "int get_search_range() const",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "pathfinder",
+      "signature": "void set_search_range(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "library",
+      "signature": "bool load(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "library",
+      "signature": "bool unload()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "combination",
+      "signature": "void reset()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "combination",
+      "signature": "bool generate_unique_combinations(uint, uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "combination",
+      "signature": "bool generate_all_combinations(uint, uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "combination",
+      "signature": "bool next(int[]@)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "dictionary@ deserialize(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string[]@ string_split(const string& in, const string& in, bool)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double string_to_number(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string number_to_words(double, bool)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string number_to_hex_string(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double hex_string_to_number(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double string_len(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_left(const string& in, uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string read_environment_variable(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_mid(const string& in, uint, uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_right(const string& in, uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_reverse(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_trim_left(const string& in, uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_trim_right(const string& in, uint)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int string_contains(const string& in, const string& in, int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_replace(string& in, const string& in, const string& in, bool)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool string_is_digits(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool string_is_alphabetic(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool string_is_alphanumeric(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool string_is_upper_case(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool string_is_lower_case(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_to_upper_case(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_to_lower_case(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double character_to_ascii(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string ascii_to_character(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_to_hex(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string hex_to_string(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int string_distance(string& in, string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_base64_encode(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_base64_decode(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_encrypt(const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_decrypt(const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string add_fx(const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string delete_fx(const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool file_encrypt(const string& in, const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool file_decrypt(const string& in, const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "uint crc32(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string string_compress(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool screen_reader_speak(int, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool screen_reader_speak_interrupt(int, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool screen_reader_stop_speech(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool screen_reader_is_running(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool screen_reader_unload_library(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool screen_reader_braille(int, string)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "long random(long, long)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string random_get_state()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool random_set_state(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double round(double, int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double absolute(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double ceiling(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double floor(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double sine(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double cosine(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double tangent(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double arc_sine(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double arc_cosine(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double arc_tangent(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double square_root(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double power(double& in, double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double log(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double log10(double& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_last_error()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_last_error_text()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_call_stack()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double get_call_stack_size()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool assert(bool& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool start_profiling()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool stop_profiling()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool generate_profile(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool set_error_output(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool get_SCRIPT_COMPILED()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_SCRIPT_CURRENT_LINE()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_SCRIPT_CURRENT_FILE()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_SCRIPT_CURRENT_FUNCTION()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_COMMAND_LINE()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_DIRECTORY_TEMP()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_DATE_YEAR()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_DATE_MONTH()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_DATE_MONTH_NAME()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_DATE_DAY()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_DATE_WEEKDAY()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string get_DATE_WEEKDAY_NAME()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_TIME_HOUR()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_TIME_MINUTE()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_TIME_SECOND()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool file_exists(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool directory_exists(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool file_delete(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool directory_delete(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool directory_create(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool file_copy(const string& in, const string& in, bool)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string[]@ find_files(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool clipboard_copy_text(string)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string clipboard_read_text()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool set_sound_decryption_key(const string& in, bool)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool open_sound_device(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string[]@ list_sound_devices()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool set_sound_storage(string)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "double get_sound_master_volume()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool set_sound_master_volume(double)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool alert(const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool set_game_window_title(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool show_game_window(const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool is_admin()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string input_box(const string& in, const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int question(const string& in, const string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "void exit()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int[]@ keys_pressed()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int[]@ keys_down()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool key_pressed(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int[]@ keys_released()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int[]@ keys_up()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool key_down(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool key_up(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool key_released(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool force_key_down(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool force_key_up(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool reset_forced_key(int)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool install_keyhook()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool uninstall_keyhook()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_MOUSE_X()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_MOUSE_Y()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "int get_MOUSE_Z()",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "bool mouse_down(int& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string url_post(string& in, string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string url_encode(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string url_decode(string& in)",
+      "registered_name_and_arity": true
+    },
+    {
+      "scope": "global",
+      "signature": "string file_hash(const string& in, int, bool)",
+      "registered_name_and_arity": true
+    }
+  ],
+  "matched": 442,
+  "audited": 442,
+  "missing_by_type": {}
+}

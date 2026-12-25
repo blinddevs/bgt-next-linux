@@ -1,0 +1,8 @@
+void main()
+{
+    print("BGT Next: dziala kompilowalny silnik x64.");
+    file result;
+    assert(result.open("hello-result.txt", "wb"));
+    result.write("Hello from BGT!");
+    result.close();
+}

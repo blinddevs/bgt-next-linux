@@ -1,0 +1,50 @@
+BGT Next 0.1.0 — third-party components
+
+Original BGT 1.3 revision 2
+Copyright 2010-2014 Blastbay Studios. Original EULA: LICENCJA_BGT.htm.
+Eight original helper scripts are distributed unmodified in include/.
+Original compiler/runtime decompilation is archived separately from the new
+implementation; this document does not change the license of original code.
+
+AngelScript 2.39.0, Andreas Jonsson / AngelCode
+https://www.angelcode.com/angelscript/
+SDK: https://www.angelcode.com/angelscript/sdk/files/angelscript_2.39.0.zip
+SHA-256 f029bea4e52c360c750d3a805b80f9317d177241fadbc8f93845e38355d11287
+zlib-style license; full notice in licenses/AngelScript.txt and source headers.
+The generated scriptstdstring_bgt.cpp is marked as altered: bool formatting
+and indexed string access are changed for compatibility with BGT.
+
+ENet, Lee Salzman, MIT license
+https://github.com/lsalzman/enet
+Commit 5a9c537fd464b3c6d3c55e1d3bd47588faf71b42
+License: licenses/ENet.txt and upstream/enet/LICENSE.
+
+miniaudio, David Reid, public domain or MIT No Attribution
+https://github.com/mackron/miniaudio
+Commit 877ea4a7c2601c7b0f2a44e83dfac42e6470fea6
+License: licenses/miniaudio.txt and upstream/miniaudio/LICENSE.
+Ogg Vorbis decoder: stb_vorbis.c, Sean Barrett, public domain or MIT,
+with its complete license notice retained at the end of the source file.
+
+BGT format reference: bgt-decomp-tools, KamiKitsune420 (Adel Spence), MIT
+https://github.com/KamiKitsune420/bgt-decomp-tools
+Commit 58c5be4dd7ef512f77a89426f3e7e4d834b5b953
+Used to reconstruct legacy compression, AES framing/KDF, asset packaging
+and computer-ID behavior. Notice: licenses/bgt-decomp-tools.txt.
+
+NVDA Controller Client 2025.3, NV Access and contributors, LGPL version 2.1
+Official SDK: https://download.nvaccess.org/releases/2025.3/nvda_2025.3_controllerClient.zip
+The unmodified x64/nvdaControllerClient.dll is renamed
+nvdaControllerClient64.dll for compatibility with the BGT adapter.
+It is dynamically loaded and may be replaced independently by the user.
+License: licenses/NVDA-Controller.txt; upstream usage notes are also included.
+Corresponding upstream source archive, including build instructions:
+licenses/nvda-2025.3-source.zip, downloaded unmodified from
+https://codeload.github.com/nvaccess/nvda/zip/refs/tags/release-2025.3
+Its external build dependencies remain subject to their own licenses.
+
+Reader API identifiers/method names were checked against the vendor adapter
+implementations in Tolk: https://github.com/dkager/tolk . BGT Next uses its
+own COM-dispatch and dynamic-DLL adapters; Tolk code and binaries are not
+linked or distributed. JAWS, Window-Eyes and System Access installations
+remain external dependencies; SAAPI64.dll is not included.

@@ -1,0 +1,21 @@
+void main()
+{
+    show_game_window("BGT Next - audio example");
+    tts_voice voice;
+    string instructions = "Press space to play a tone. Press escape to exit.";
+    if(screen_reader_is_running(NVDA))
+        screen_reader_speak_interrupt(NVDA, instructions);
+    else
+        voice.speak(instructions);
+
+    tone_synth synth;
+    synth.note_ms("A4", 180);
+    sound@ tone = synth.write_wave_sound();
+    while(!key_pressed(KEY_ESCAPE))
+    {
+        if(key_pressed(KEY_SPACE) && tone !is null)
+            tone.play();
+        wait(5);
+    }
+    if(tone !is null) tone.close();
+}

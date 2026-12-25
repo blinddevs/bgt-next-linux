@@ -263,6 +263,13 @@ void stringFromDouble(double value, std::string *self) {
         std::snprintf(buffer, sizeof(buffer), "%.6g", value);
     new (self) std::string(buffer);
 }
+// bgt-next: BGT also accepts string(bool), which decompiled games use for
+// boolean-to-text. BGT spells the result "true" and "false".
+void stringFromBool(bool value, std::string *self) {
+    if (!self)
+        return;
+    new (self) std::string(value ? "true" : "false");
+}
 void stringFromUInt(asQWORD value, std::string *self) {
     if (!self)
         return;
@@ -278,6 +285,9 @@ void registerStrings(asIScriptEngine *e) {
     checked(e->RegisterObjectBehaviour("string", asBEHAVE_CONSTRUCT, "void f(uint64)", asFUNCTION(stringFromUInt),
                                        asCALL_CDECL_OBJLAST),
             "string(uint)");
+    checked(e->RegisterObjectBehaviour("string", asBEHAVE_CONSTRUCT, "void f(bool)", asFUNCTION(stringFromBool),
+                                       asCALL_CDECL_OBJLAST),
+            "string(bool)");
     checked(e->RegisterObjectMethod("string", "string get_opIndex(uint) const property", asFUNCTION(indexGet),
                                     asCALL_CDECL_OBJLAST),
             "string index get");

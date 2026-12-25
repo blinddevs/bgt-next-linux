@@ -580,6 +580,9 @@ void initialize(Runtime &runtime) {
     e->SetEngineProperty(asEP_PROPERTY_ACCESSOR_MODE, 3);
     e->SetEngineProperty(asEP_ALLOW_IMPLICIT_HANDLE_TYPES, true);
     e->SetEngineProperty(asEP_INIT_GLOBAL_VARS_AFTER_BUILD, false);
+    // bgt-next: BGT lets a script default-construct a class that only declares a
+    // parameterised constructor, which decompiled games rely on.
+    e->SetEngineProperty(asEP_ALWAYS_IMPL_DEFAULT_CONSTRUCT, true);
     checked(e->RegisterTypedef("long", "int"), "long");
     checked(e->RegisterTypedef("ulong", "uint"), "ulong");
     checked(e->RegisterTypedef("short", "int16"), "short");

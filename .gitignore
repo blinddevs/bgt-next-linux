@@ -1,5 +1,9 @@
 /build/
-/build-*/
 /dist/
-*.o
-*.a
+/verification*/
+/tools/ghidra*/
+/tools/jdk*/
+/upstream/*/.git/
+__pycache__/
+hello-result.txt
+*.building-*

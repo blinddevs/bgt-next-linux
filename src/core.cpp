@@ -577,7 +577,7 @@ void initialize(Runtime &runtime) {
     auto *e = runtime.engine;
     checked(e->SetMessageCallback(asFUNCTION(messages), nullptr, asCALL_CDECL), "message callback");
     e->SetEngineProperty(asEP_ALLOW_UNSAFE_REFERENCES, true);
-    e->SetEngineProperty(asEP_PROPERTY_ACCESSOR_MODE, 2);
+    e->SetEngineProperty(asEP_PROPERTY_ACCESSOR_MODE, 3);
     e->SetEngineProperty(asEP_ALLOW_IMPLICIT_HANDLE_TYPES, true);
     e->SetEngineProperty(asEP_INIT_GLOBAL_VARS_AFTER_BUILD, false);
     checked(e->RegisterTypedef("long", "int"), "long");
@@ -586,6 +586,16 @@ void initialize(Runtime &runtime) {
     checked(e->RegisterTypedef("ushort", "uint16"), "ushort");
     RegisterStdString(e);
     RegisterScriptArray(e, true);
+    // bgt-next: BGT lets scripts call the array accessors as plain methods, and
+    // decompiled BGT games do (arr.get_length(), arr.set_length(n)). The add-on
+    // registers them only as property accessors, which are not callable, so add
+    // the callable forms here.
+    checked(e->RegisterObjectMethod("array<T>", "uint get_length() const", asMETHOD(CScriptArray, GetSize),
+                                    asCALL_THISCALL),
+            "array get_length");
+    checked(e->RegisterObjectMethod("array<T>", "void set_length(uint)",
+                                    asMETHODPR(CScriptArray, Resize, (asUINT), void), asCALL_THISCALL),
+            "array set_length");
     arrayAliases(e);
     RegisterStdStringUtils(e);
     RegisterScriptDictionary(e);

@@ -126,6 +126,9 @@ struct KeyHandle {
 // ------------------------------------------------------------------ files
 struct FileHandle {
     int fd = -1;
+    // A process handle is a FileHandle with no descriptor and a pid, so that
+    // CloseHandle can delete it safely instead of treating a pid as a pointer.
+    int pid = -1;
 };
 
 std::string errnoToWin32(int value) {
@@ -471,7 +474,10 @@ BOOL CreateProcessW(LPCWSTR application, LPWSTR commandLine, SECURITY_ATTRIBUTES
         ::_exit(127);
     }
     if (process) {
-        process->hProcess = reinterpret_cast<HANDLE>(static_cast<std::intptr_t>(pid));
+        auto *handle = new FileHandle;
+        handle->fd = -1;
+        handle->pid = pid;
+        process->hProcess = handle;
         process->hThread = nullptr;
         process->dwProcessId = static_cast<DWORD>(pid);
         process->dwThreadId = 0;
@@ -481,10 +487,17 @@ BOOL CreateProcessW(LPCWSTR application, LPWSTR commandLine, SECURITY_ATTRIBUTES
 
 DWORD WaitForSingleObject(HANDLE handle, DWORD milliseconds) {
     (void)milliseconds;
-    auto pid = static_cast<pid_t>(reinterpret_cast<std::intptr_t>(handle));
-    int status = 0;
-    if (::waitpid(pid, &status, 0) < 0)
+    if (!handle || handle == INVALID_HANDLE_VALUE)
         return static_cast<DWORD>(-1);
+    auto *file = static_cast<FileHandle *>(handle);
+    if (file->pid <= 0)
+        return static_cast<DWORD>(-1);
+    int status = 0;
+    while (::waitpid(static_cast<pid_t>(file->pid), &status, 0) < 0) {
+        if (errno != EINTR)
+            return static_cast<DWORD>(-1);
+    }
+    file->pid = -1;
     return 0;
 }
 

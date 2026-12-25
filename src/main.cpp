@@ -1,4 +1,10 @@
 #include "runtime.hpp"
+#ifndef _WIN32
+#include <csignal>
+#include <cstdio>
+#include <execinfo.h>
+#include <unistd.h>
+#endif
 #include <windows.h>
 #ifndef _WIN32
 #include <sys/stat.h>
@@ -289,10 +295,43 @@ int wmain(int argc, wchar_t **argv) {
 }
 
 #ifndef _WIN32
+// A crash in a game should say where it happened instead of dying silently, which
+// is what a Linux user otherwise gets from a segfault in a script-driven runtime.
+void installCrashHandler() {
+    static char alternateStack[64 * 1024];
+    stack_t stack{};
+    stack.ss_sp = alternateStack;
+    stack.ss_size = sizeof alternateStack;
+    sigaltstack(&stack, nullptr);
+    struct sigaction action {};
+    action.sa_sigaction = [](int signal, siginfo_t *info, void *) {
+        const char *name = signal == SIGSEGV ? "segmentation fault"
+                           : signal == SIGBUS ? "bus error"
+                           : signal == SIGILL ? "illegal instruction"
+                                              : signal == SIGFPE ? "arithmetic error" : "signal";
+        char header[256];
+        int length = std::snprintf(header, sizeof header, "bgt-next: %s at %p\n", name,
+                                   info ? info->si_addr : nullptr);
+        if (length > 0)
+            (void)!::write(STDERR_FILENO, header, static_cast<std::size_t>(length));
+        void *frames[32];
+        int count = backtrace(frames, 32);
+        backtrace_symbols_fd(frames, count, STDERR_FILENO);
+        ::_exit(128 + signal);
+    };
+    action.sa_flags = SA_SIGINFO | SA_ONSTACK;
+    sigemptyset(&action.sa_mask);
+    for (int signal : {SIGSEGV, SIGBUS, SIGILL, SIGFPE})
+        sigaction(signal, &action, nullptr);
+}
+#endif
+
+#ifndef _WIN32
 // POSIX entry point: the body above already takes a wide argv, so this only
 // converts what the kernel hands over. The locale is pinned to UTF-8 because
 // std::filesystem converts wchar_t paths through the global locale.
 int main(int argc, char **argv) {
+    installCrashHandler();
     if (!std::setlocale(LC_ALL, "C.utf8"))
         std::setlocale(LC_ALL, "C.UTF-8");
     std::vector<std::wstring> storage;

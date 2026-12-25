@@ -1754,7 +1754,10 @@ int asCBuilder::CheckNameConflict(const char *name, asCScriptNode *node, asCScri
 	}
 
 	// Property names must be checked against function names
-	if (isProperty)
+	// bgt-next: BGT allows a global variable to share its name with a global
+	// function (decompiled games have `int round` next to round(), and `log`
+	// next to log()). The compiler resolves the name by context instead.
+	if (false && isProperty)
 	{
 		for (asUINT n = 0; n < engine->registeredGlobalFuncs.GetSize(); n++)
 		{
@@ -1914,7 +1917,10 @@ int asCBuilder::CheckNameConflict(const char *name, asCScriptNode *node, asCScri
 	}
 	
 	// Property names must be checked against function names
-	if (isProperty)
+	// bgt-next: BGT allows a global variable to share its name with a global
+	// function (decompiled games have `int round` next to round(), and `log`
+	// next to log()). The compiler resolves the name by context instead.
+	if (false && isProperty)
 	{
 		for (n = 0; n < functions.GetLength(); n++)
 		{

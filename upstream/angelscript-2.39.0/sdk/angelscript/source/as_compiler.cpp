@@ -11035,6 +11035,17 @@ asCCompiler::SYMBOLTYPE asCCompiler::SymbolLookupMember(const asCString &name, a
 
 bool asCCompiler::isAmbiguousSymbol(const asCString &name, asCScriptNode* errNode, SYMBOLTYPE& currentType, SYMBOLTYPE nextType)
 {
+	// bgt-next: a global function and a variable of the same name are not an
+	// ambiguity in BGT. The variable wins for reads and assignments, and the
+	// function stays in the chain so a call still resolves to it.
+	if (nextType == SL_GLOBALFUNC && currentType != SL_NOMATCH && currentType != SL_GLOBALFUNC)
+		return false;
+	if (currentType == SL_GLOBALFUNC && nextType != SL_NOMATCH && nextType != SL_GLOBALFUNC)
+	{
+		currentType = nextType;
+		return false;
+	}
+
 	if (currentType != SL_NOMATCH && currentType != nextType)
 	{
 		asCString msg;
@@ -13223,6 +13234,24 @@ int asCCompiler::CompileFunctionCall(asCScriptNode *node, asCExprContext *ctx, a
 		msg.Format(TXT_NO_MATCHING_SYMBOL_s, smbl.AddressOf());
 		Error(msg, node);
 		return -1;
+	}
+
+	// bgt-next: BGT lets a variable share its name with a global function. A name
+	// that is called resolves to the function even when a variable of the same
+	// name is in scope; reads and assignments still resolve to the variable.
+	if (symbolType == SL_GLOBALVAR || symbolType == SL_GLOBALCONST || symbolType == SL_GLOBALPROPACCESS)
+	{
+		asSNameSpace *ns = lookupResult.symbolNamespace;
+		asCArray<int> candidates;
+		builder->GetFunctionDescriptions(name.AddressOf(), candidates, ns);
+		if (candidates.GetLength() > 0)
+		{
+			symbolType = SL_GLOBALFUNC;
+			lookupResult.next = 0;
+			lookupResult.methodName = ns && ns->name != "" ? ns->name + "::" + name : name;
+			lookupResult.symbolNamespace = ns;
+			lookupResult.type.SetUndefinedFuncHandle(engine);
+		}
 	}
 
 	// Is the symbol matching a variable/property?

@@ -560,6 +560,11 @@ CScriptArray *stringArray(const std::vector<std::string> &values) {
     return result;
 }
 void pumpMessages() {
+#ifndef _WIN32
+    // Children started with run(..., wait=false) are nobody's to wait for; the
+    // signal handler only sets a flag and this is where it is read.
+    reapFinishedChildren();
+#endif
     MSG message{};
     while (PeekMessageW(&message, nullptr, 0, 0, PM_REMOVE)) {
         TranslateMessage(&message);

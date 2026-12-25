@@ -22,12 +22,50 @@
 #include <map>
 #include <mutex>
 #include <string>
+#include <atomic>
+#include <csignal>
+#include <mutex>
+#include <set>
+#include <sys/wait.h>
 #include <thread>
 #include <vector>
 
 namespace {
 
 thread_local DWORD lastError = 0;
+
+// Children nobody waits for. A signal handler may only set a flag; the set of
+// pids and the waitpid calls are touched from ordinary code.
+std::mutex childMutex;
+std::set<pid_t> detachedChildren;
+volatile std::sig_atomic_t childExited = 0;
+
+void bgtChildExited(int) {
+    // Async-signal-safe: a plain store to a sig_atomic_t.
+    childExited = 1;
+}
+
+void installChildHandler() {
+    static std::once_flag once;
+    std::call_once(once, [] {
+        struct sigaction action {};
+        action.sa_handler = bgtChildExited;
+        action.sa_flags = SA_NOCLDSTOP | SA_RESTART;
+        sigemptyset(&action.sa_mask);
+        sigaction(SIGCHLD, &action, nullptr);
+    });
+}
+
+void detachChild(pid_t pid) {
+    installChildHandler();
+    std::lock_guard<std::mutex> lock(childMutex);
+    detachedChildren.insert(pid);
+}
+
+void adoptChild(pid_t pid) {
+    std::lock_guard<std::mutex> lock(childMutex);
+    detachedChildren.erase(pid);
+}
 
 std::string narrow(const wchar_t *text, std::size_t length) {
     std::string result;
@@ -473,6 +511,8 @@ BOOL CreateProcessW(LPCWSTR application, LPWSTR commandLine, SECURITY_ATTRIBUTES
         ::execl("/bin/sh", "sh", "-c", line.c_str(), static_cast<char *>(nullptr));
         ::_exit(127);
     }
+    if (pid > 0)
+        detachChild(pid);
     if (process) {
         auto *handle = new FileHandle;
         handle->fd = -1;
@@ -492,6 +532,7 @@ DWORD WaitForSingleObject(HANDLE handle, DWORD milliseconds) {
     auto *file = static_cast<FileHandle *>(handle);
     if (file->pid <= 0)
         return static_cast<DWORD>(-1);
+    adoptChild(static_cast<pid_t>(file->pid));
     int status = 0;
     while (::waitpid(static_cast<pid_t>(file->pid), &status, 0) < 0) {
         if (errno != EINTR)
@@ -1052,3 +1093,22 @@ BOOL CryptStringToBinaryA(LPCSTR text, DWORD textSize, DWORD flags, BYTE *binary
 }
 
 } // extern "C"
+
+namespace bgt {
+// Reaps children that were started without anybody waiting for them. Called from
+// the main loop when the SIGCHLD flag is set; never from the handler itself.
+void reapFinishedChildren() {
+    if (!childExited)
+        return;
+    childExited = 0;
+    std::lock_guard<std::mutex> lock(childMutex);
+    for (auto it = detachedChildren.begin(); it != detachedChildren.end();) {
+        int status = 0;
+        auto result = ::waitpid(*it, &status, WNOHANG);
+        if (result == *it || (result < 0 && errno == ECHILD))
+            it = detachedChildren.erase(it);
+        else
+            ++it;
+    }
+}
+} // namespace bgt

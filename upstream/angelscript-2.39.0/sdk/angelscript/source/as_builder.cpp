@@ -1710,7 +1710,9 @@ int asCBuilder::CheckNameConflict(const char *name, asCScriptNode *node, asCScri
 
 	// Check against global properties
 	// Virtual properties are allowed to have the same name as a real property
-	if( !isVirtualProperty && DoesGlobalPropertyExist(name, ns) )
+	// bgt-next: BGT allows a global function to share its name with a global
+	// variable, and decompiled games have it (round(), log()).
+	if( false && !isVirtualProperty && DoesGlobalPropertyExist(name, ns) )
 	{
 		if( code )
 		{

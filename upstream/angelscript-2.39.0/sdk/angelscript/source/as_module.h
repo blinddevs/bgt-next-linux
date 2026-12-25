@@ -112,6 +112,9 @@ public:
 	virtual asDWORD     SetAccessMask(asDWORD accessMask);
 	virtual int         SetDefaultNamespace(const char *nameSpace);
 	virtual const char *GetDefaultNamespace() const;
+	// bgt-next: the compiler needs the namespace object itself, not just its name,
+	// to look up functions declared in this module.
+	asSNameSpace       *GetDefaultNamespaceObject() const { return m_defaultNamespace; }
 
 	// Script functions
 	virtual asUINT             GetFunctionCount() const;

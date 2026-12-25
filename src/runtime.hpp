@@ -82,4 +82,9 @@ void initialize(Runtime &runtime);
 int compile(Runtime &runtime, const fs::path &path);
 int execute(Runtime &runtime);
 void pumpMessages();
+#ifndef _WIN32
+// Reaps children that were started without anybody waiting for them. Called from
+// the main loop, never from the signal handler.
+void reapFinishedChildren();
+#endif
 } // namespace bgt

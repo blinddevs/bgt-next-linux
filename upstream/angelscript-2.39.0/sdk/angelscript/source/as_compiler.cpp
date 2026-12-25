@@ -13244,6 +13244,23 @@ int asCCompiler::CompileFunctionCall(asCScriptNode *node, asCExprContext *ctx, a
 		asSNameSpace *ns = lookupResult.symbolNamespace;
 		asCArray<int> candidates;
 		builder->GetFunctionDescriptions(name.AddressOf(), candidates, ns);
+		// A function declared in this module lives in the module's default
+		// namespace, which is not always the namespace the variable was found in,
+		// so search there too and merge.
+		if (builder->module && builder->module->GetDefaultNamespaceObject() &&
+			builder->module->GetDefaultNamespaceObject() != ns)
+		{
+			asCArray<int> more;
+			builder->GetFunctionDescriptions(name.AddressOf(), more, builder->module->GetDefaultNamespaceObject());
+			for (asUINT i = 0; i < more.GetLength(); ++i)
+			{
+				bool known = false;
+				for (asUINT j = 0; j < candidates.GetLength(); ++j)
+					if (candidates[j] == more[i]) { known = true; break; }
+				if (!known)
+					candidates.PushLast(more[i]);
+			}
+		}
 		if (candidates.GetLength() > 0)
 		{
 			symbolType = SL_GLOBALFUNC;
